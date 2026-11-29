@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2026-11-28",
-  "lastChecked": "2026-11-28",
+  "lastUpdated": "2026-11-29",
+  "lastChecked": "2026-11-29",
   "stories": [
-    {
-      "id": "2026-11-01-ms-three-parts",
-      "added": "2026-11-01",
-      "order": 2,
-      "tag": "Research",
-      "when": "10/30/2026",
-      "title": "Experts: MS activity, day-to-day impact and progression are separate things",
-      "summary": "In a panel discussion, MS specialists said inflammation, everyday symptoms and slow worsening of disability can each happen without the others. They say treatments now control relapses well, so future work should focus on progression. This is expert opinion, not a new study.",
-      "source": "NeurologyLive",
-      "url": "https://www.neurologylive.com/view/how-ms-understanding-has-evolved-activity-impact-and-progression"
-    },
     {
       "id": "2026-11-01-blood-tests-interview",
       "added": "2026-11-01",
@@ -693,6 +682,18 @@
       "summary": "In 113 young people, those with pediatric-onset MS who were more active had more of some gut bacteria such as Roseburia. Activity was self-reported, and the study cannot show cause and effect.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/23/exercise-influence-gut-bacteria-children-ms-study-finds/"
+    },
+    {
+      "id": "2026-11-29-endms-conference-saskatoon",
+      "added": "2026-11-29",
+      "order": 1,
+      "tag": "Events",
+      "when": "11/29/2026",
+      "title": "MS Canada's endMS Conference opens in Saskatoon today",
+      "summary": "The three-day meeting runs Nov. 29 to Dec. 2 and brings together researchers, doctors, and people affected by MS. It includes research talks, panels, and community sessions.",
+      "why": "It shows where Canadian MS research is heading.",
+      "source": "MS Canada",
+      "url": "https://mscanada.ca/endms-conference"
     }
   ]
 }

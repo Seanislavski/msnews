@@ -1,42 +1,7 @@
 {
-  "lastUpdated": "2026-11-29",
-  "lastChecked": "2026-11-29",
+  "lastUpdated": "2026-11-30",
+  "lastChecked": "2026-11-30",
   "stories": [
-    {
-      "id": "2026-11-01-blood-tests-interview",
-      "added": "2026-11-01",
-      "order": 3,
-      "tag": "Research",
-      "when": "10/26/2026",
-      "title": "Blood tests for MS activity are moving toward routine use, company expert says",
-      "summary": "In an interview, a maker of an MS blood test said such tests may catch silent disease activity and help with treatment choices. Insurance coverage and access to blood draws remain hurdles. This is company news, and its ability to predict future disease is not yet shown.",
-      "source": "NeurologyLive",
-      "url": "https://www.neurologylive.com/view/expanding-role-blood-based-biomarkers-ms-care"
-    },
-    {
-      "id": "2026-11-03-foralumab-nasal-spray-sp-ms",
-      "added": "2026-11-03",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "11/02/2026",
-      "title": "Nasal spray foralumab: mixed results in a small progressive MS trial",
-      "summary": "Company news: a small phase 2 trial in non-active secondary progressive MS found the lower dose reduced a brain-inflammation marker on PET scans versus placebo, but the higher dose did not. The company has not released the full data.",
-      "why": "It is early and small, and no change in disability was seen, so it is not yet a proven treatment.",
-      "source": "BioSpace",
-      "url": "https://biospace.com/drug-development/tiziana-touts-multiple-sclerosis-win-at-lower-dose-as-high-dose-misses-mark"
-    },
-    {
-      "id": "2026-11-04-osbourne-fraud",
-      "added": "2026-11-04",
-      "order": 1,
-      "tag": "Living with MS",
-      "when": "11/03/2026",
-      "title": "Jack Osbourne says he sometimes feels like a \"fraud\" at MS events",
-      "summary": "On a podcast, he said he has met newer patients facing harder struggles than his. He added that MS has slowed him down at times but has not stopped him.",
-      "why": "Many people with MS feel they do not belong, or are not \"sick enough\", and he says so openly.",
-      "source": "The National Desk",
-      "url": "https://thenationaldesk.com/news/entertainment/why-jack-osbourne-says-he-feels-like-a-fraud-at-ms-events"
-    },
     {
       "id": "2026-11-04-ohio-webinar",
       "added": "2026-11-04",
@@ -694,6 +659,40 @@
       "why": "It shows where Canadian MS research is heading.",
       "source": "MS Canada",
       "url": "https://mscanada.ca/endms-conference"
+    },
+    {
+      "id": "2026-11-30-rituximab-disability-sweden",
+      "added": "2026-11-30",
+      "order": 1,
+      "tag": "Research",
+      "when": "11/23/2026",
+      "title": "Disability still crept up in many on rituximab, large Swedish study finds",
+      "summary": "Among 3,076 people with relapsing MS on rituximab, relapses and new MRI activity were rare. Even so, about 1 in 3 had confirmed disability worsening by 10 years, mostly without relapses.",
+      "why": "It shows controlling relapses is not the whole story, which is why researchers want treatments that also slow slow-building progression.",
+      "source": "Journal of Neurology (Springer)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13793303/"
+    },
+    {
+      "id": "2026-11-30-stem-cell-ravenna",
+      "added": "2026-11-30",
+      "order": 2,
+      "tag": "Treatment",
+      "when": "11/30/2026",
+      "title": "Stem cell transplant for MS: small Italian study reports mixed results",
+      "summary": "In a small study of 20 people at one hospital, 6 of 19 followed had confirmed disability improvement. Side effects were common, though no one died from the transplant. A possible immune marker did not hold up in testing.",
+      "source": "Frontiers in Immunology",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1986706/full"
+    },
+    {
+      "id": "2026-11-30-young-ms-timms-review",
+      "added": "2026-11-30",
+      "order": 3,
+      "tag": "Living with MS",
+      "when": "11/28/2026",
+      "title": "Opinion: young people with MS want more than to just survive",
+      "summary": "The head of a UK charity for adults aged 18 to 35 with MS says members struggle with work, energy and disability benefit assessments that overlook fluctuating symptoms. This is an opinion piece about a UK government review.",
+      "source": "The Big Issue",
+      "url": "https://bigissue.com/news/social-justice/young-people-with-ms-timms-review"
     }
   ]
 }

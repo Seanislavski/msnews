@@ -1,29 +1,7 @@
 {
-  "lastUpdated": "2026-11-30",
-  "lastChecked": "2026-11-30",
+  "lastUpdated": "2026-12-01",
+  "lastChecked": "2026-12-01",
   "stories": [
-    {
-      "id": "2026-11-04-ohio-webinar",
-      "added": "2026-11-04",
-      "order": 2,
-      "tag": "Events",
-      "when": "11/05/2026",
-      "title": "Free online MS Q&A with experts, Thursday evening",
-      "summary": "Ohio State Wexner Medical Center is holding a free virtual question-and-answer session on Thursday, November 5, from 6:00 to 7:30 p.m. Topics include aging with MS, symptoms, diet, exercise, medicines and research.",
-      "source": "Ohio State Wexner Medical Center",
-      "url": "https://wexnermedical.osu.edu/neurological-institute/clinical-centers/ms-and-neuroimmunology/mscommunity"
-    },
-    {
-      "id": "2026-11-04-nmss-screening-rfa",
-      "added": "2026-11-04",
-      "order": 3,
-      "tag": "Research",
-      "when": "11/02/2026",
-      "title": "National MS Society opens funding for early-detection screening tools",
-      "summary": "The Society is asking researchers to apply for money to build and test MS screening tools that are practical to use. This is a funding call from the Society, not a study result.",
-      "source": "Targeted News Service (National MS Society release)",
-      "url": "https://targetednews.com/pr_disp.php?pr_id=9817883"
-    },
     {
       "id": "2026-11-05-gluten-free-diet-review",
       "added": "2026-11-05",
@@ -693,6 +671,29 @@
       "summary": "The head of a UK charity for adults aged 18 to 35 with MS says members struggle with work, energy and disability benefit assessments that overlook fluctuating symptoms. This is an opinion piece about a UK government review.",
       "source": "The Big Issue",
       "url": "https://bigissue.com/news/social-justice/young-people-with-ms-timms-review"
+    },
+    {
+      "id": "2026-12-01-fatigue-processing-speed",
+      "added": "2026-12-01",
+      "order": 1,
+      "tag": "Research",
+      "when": "11/30/2026",
+      "title": "Slower thinking speed may help explain MS fatigue",
+      "summary": "In a small Belgian study of 34 people with relapsing MS and 32 healthy adults, people with MS processed information more slowly and reported more long-term fatigue. When a task was matched to each person's speed, the groups did not differ on measures of tiring during the task.",
+      "why": "It suggests everyday fatigue and thinking speed may be linked, though this small study shows a link, not proof.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/30/slower-brain-processing-speed-help-explain-fatigue-ms/"
+    },
+    {
+      "id": "2026-12-01-cando-ms-texas-webinar",
+      "added": "2026-12-01",
+      "order": 2,
+      "tag": "Events",
+      "when": "12/01/2026",
+      "title": "Free webinar tonight on progressive MS and new treatments",
+      "summary": "Can Do MS is hosting a free online talk for the Texas MS community, 7:00 to 8:00 pm Eastern time today. Registration is on the event page.",
+      "source": "Can Do MS",
+      "url": "https://cando-ms.org/event/texas-ms-community-webinar-understanding-progressive-ms-and-new-treatments-for-ms/"
     }
   ]
 }

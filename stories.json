@@ -1,41 +1,7 @@
 {
-  "lastUpdated": "2026-12-01",
-  "lastChecked": "2026-12-01",
+  "lastUpdated": "2026-12-02",
+  "lastChecked": "2026-12-02",
   "stories": [
-    {
-      "id": "2026-11-05-gluten-free-diet-review",
-      "added": "2026-11-05",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/04/2026",
-      "title": "Review finds little proof that a gluten-free diet helps MS",
-      "summary": "A review of six small studies found possible gains in fatigue and quality of life, but no convincing effect on MS activity or disability. The evidence was rated very low certainty, and many studies were not randomized.",
-      "why": "It is unclear whether any benefit came from avoiding gluten or from other diet changes made at the same time.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/04/review-casts-doubt-clinical-benefits-gluten-free-diet-ms/"
-    },
-    {
-      "id": "2026-11-05-canada-ocrevus-children",
-      "added": "2026-11-05",
-      "order": 2,
-      "tag": "Treatment",
-      "when": "11/04/2026",
-      "title": "Canada approves Ocrevus for children with relapsing MS",
-      "summary": "Health Canada approved Ocrevus, an infusion given twice a year, for relapsing-remitting MS in patients 10 and older. In a trial of 187 children and teens, it controlled relapses at least as well as fingolimod, with fewer new lesions.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/04/canada-expands-ocrevus-approval-children-relapsing-ms/"
-    },
-    {
-      "id": "2026-11-05-rmmsc-education-summit",
-      "added": "2026-11-05",
-      "order": 3,
-      "tag": "Events",
-      "when": "11/07/2026",
-      "title": "MS Education Summit in Aurora, Colorado, Saturday",
-      "summary": "The Rocky Mountain MS Center is hosting a morning of talks on MS care and treatment, from 9 AM to 12:15 PM. The listing says in person; the title mentions an online option, but no access details are given.",
-      "source": "Eventbrite (Rocky Mountain MS Center)",
-      "url": "https://www.eventbrite.com/e/ms-education-summit-fall-2026-in-person-or-online-registration-1998916231257"
-    },
     {
       "id": "2026-11-06-remibrutinib-vs-teriflunomide",
       "added": "2026-11-06",
@@ -694,6 +660,40 @@
       "summary": "Can Do MS is hosting a free online talk for the Texas MS community, 7:00 to 8:00 pm Eastern time today. Registration is on the event page.",
       "source": "Can Do MS",
       "url": "https://cando-ms.org/event/texas-ms-community-webinar-understanding-progressive-ms-and-new-treatments-for-ms/"
+    },
+    {
+      "id": "2026-12-02-spain-ms-mortality",
+      "tag": "Research",
+      "when": "12/02/2026",
+      "title": "Spanish study: people with MS still died earlier than others",
+      "summary": "Researchers followed 474 people with MS in one Basque health area and found the death rate was about 2.9 times that of the general population. Those who died were older than in an earlier local group, and the authors say this does not show better survival.",
+      "why": "It is one region with few deaths, so it cannot predict any one person's outlook.",
+      "source": "Frontiers in Neurology",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1986878/full",
+      "added": "2026-12-02",
+      "order": 1
+    },
+    {
+      "id": "2026-12-02-propionate-pediatric-ms",
+      "tag": "Research",
+      "when": "12/01/2026",
+      "title": "Gut-bacteria fatty acid tied to calmer MS in young people",
+      "summary": "In 127 teens with MS, higher blood levels of propionate, a fatty acid made by gut bacteria, went with fewer relapses and less MRI activity. This is a link, not proof, and fiber intake alone did not raise propionate much.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/01/fatty-acid-gut-bacteria-tied-ms-activity-young-patients/",
+      "added": "2026-12-02",
+      "order": 2
+    },
+    {
+      "id": "2026-12-02-astragalus-mice",
+      "tag": "Research",
+      "when": "12/01/2026",
+      "title": "Plant compound protected myelin in mice",
+      "summary": "In mice with chemically induced myelin damage and in cell tests, a sugar-like compound from the astragalus plant helped preserve myelin. It is early lab work and says nothing yet about safety or benefit in people.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/01/plant-compound-protects-myelin-ms-mouse-model-study-finds/",
+      "added": "2026-12-02",
+      "order": 3
     }
   ]
 }

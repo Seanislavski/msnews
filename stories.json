@@ -1,42 +1,7 @@
 {
-  "lastUpdated": "2026-12-02",
-  "lastChecked": "2026-12-02",
+  "lastUpdated": "2026-12-03",
+  "lastChecked": "2026-12-03",
   "stories": [
-    {
-      "id": "2026-11-06-remibrutinib-vs-teriflunomide",
-      "added": "2026-11-06",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "11/03/2026",
-      "title": "Remibrutinib pill cut relapses versus Aubagio in two large trials",
-      "summary": "Company news: Novartis reports two Phase 3 trials in about 2,000 people with relapsing MS. The pill remibrutinib cut yearly relapses by 31% to 35% compared with Aubagio. Its effect on disability was not firmly proven.",
-      "why": "It is not approved yet; the company plans to seek approval.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/03/experimental-ms-therapy-outperforms-approved-treatment-trials/"
-    },
-    {
-      "id": "2026-11-06-exercise-quality-of-life",
-      "added": "2026-11-06",
-      "order": 2,
-      "tag": "Living with MS",
-      "when": "11/05/2026",
-      "title": "Active people with MS reported better quality of life",
-      "summary": "In a survey of 1,083 adults with MS, high physical activity went with better mobility, less fatigue and less walking disability. It is a link, not proof, and the data were self-reported.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/05/study-links-exercise-better-quality-life-multiple-sclerosis/"
-    },
-    {
-      "id": "2026-11-06-pro-1562-myelin-trial",
-      "added": "2026-11-06",
-      "order": 3,
-      "tag": "Research",
-      "when": "11/05/2026",
-      "title": "First dose given in trial of myelin-repair pill PRO-1562",
-      "summary": "Company news: Progentos has started an early safety trial in healthy adults in Australia. Benefits so far come only from animal studies. A later phase will test people with relapsing MS.",
-      "why": "No approved drug can rebuild lost myelin yet, so early trials like this are watched closely.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/05/potential-myelin-sheath-repair-treatment-ms-enters-clinical-trial/"
-    },
     {
       "id": "2026-11-06-word-finding-lexical",
       "added": "2026-11-06",
@@ -694,6 +659,40 @@
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/01/plant-compound-protects-myelin-ms-mouse-model-study-finds/",
       "added": "2026-12-02",
       "order": 3
+    },
+    {
+      "id": "2026-12-03-ocrevus-sc-canada",
+      "added": "2026-12-03",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/02/2026",
+      "title": "Health Canada approves under-the-skin Ocrevus for relapsing and primary progressive MS",
+      "summary": "Health Canada cleared an injection form of Ocrevus (ocrelizumab) for adults with relapsing-remitting or primary progressive MS. It takes about 10 minutes, versus 2 to 3.5 hours for the infusion, and is given twice a year.",
+      "why": "Another way to receive the same medicine may mean less time in the infusion chair.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/02/canada-approves-under-skin-injection-ms-types/"
+    },
+    {
+      "id": "2026-12-03-acupuncture-ms-pain-review",
+      "added": "2026-12-03",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/02/2026",
+      "title": "Review: acupuncture for MS pain is plausible, but evidence is not yet enough",
+      "summary": "A review of studies on acupuncture for MS-related pain says it may work in the body in plausible ways. The authors say current clinical evidence is not enough to recommend it and call for better-controlled trials.",
+      "source": "Journal of Pain Research (Dove Medical Press)",
+      "url": "https://www.dovepress.com/acupuncture-for-multiple-sclerosis-related-pain-clinical-evidence-and--peer-reviewed-fulltext-article-JPR"
+    },
+    {
+      "id": "2026-12-03-foralumab-safety-report",
+      "added": "2026-12-03",
+      "order": 3,
+      "tag": "Treatment",
+      "when": "12/02/2026",
+      "title": "Company news: no serious side effects tied to nasal spray foralumab so far",
+      "summary": "The maker reports no serious side effects attributed to foralumab, an experimental nasal spray, in a safety report covering people with nonactive secondary progressive MS and other conditions. Benefit claims come from 14 people with no comparison group, so they are early.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/02/long-term-data-back-safety-experimental-nasal-spray-ms/"
     }
   ]
 }

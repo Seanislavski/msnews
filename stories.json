@@ -1,42 +1,7 @@
 {
-  "lastUpdated": "2026-12-03",
-  "lastChecked": "2026-12-03",
+  "lastUpdated": "2026-12-04",
+  "lastChecked": "2026-12-04",
   "stories": [
-    {
-      "id": "2026-11-06-word-finding-lexical",
-      "added": "2026-11-06",
-      "order": 4,
-      "tag": "Research",
-      "when": "11/04/2026",
-      "title": "Word-finding trouble in MS may be more than slow thinking",
-      "summary": "In a small study of 38 people with relapsing MS and 23 without, people with MS were slower and made slightly more errors on naming tasks. The errors were not fully explained by slower thinking speed.",
-      "source": "Frontiers in Behavioral Neuroscience",
-      "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2026.1991139/full"
-    },
-    {
-      "id": "2026-11-07-ocean-sailing-ms",
-      "added": "2026-11-07",
-      "order": 1,
-      "tag": "Living with MS",
-      "when": "11/06/2026",
-      "title": "A 10-day ocean sailing trip looked safe in a small MS study",
-      "summary": "In a small study of 15 adults with mild to moderate MS and no comparison group, strength, walking, balance and thinking did not change after a 10-day sailing expedition. Most had mild or moderate seasickness, and there were no serious problems.",
-      "why": "It suggests sailing may be a workable way to stay active, but larger studies are needed.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/06/study-shows-ocean-sailing-safe-feasible-adults-ms/"
-    },
-    {
-      "id": "2026-11-08-uk-ms-healthcare-costs",
-      "added": "2026-11-08",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/06/2026",
-      "title": "UK study puts a number on the healthcare cost of MS",
-      "summary": "Researchers at Bangor University looked at nearly 6,000 people with MS. Average healthcare costs were about £2,800 over three months, and almost £9,400 for people with significant disability and fast-changing disease.",
-      "why": "The study also found MS ranked in the lowest 10% of quality-of-life scores among common long-term conditions.",
-      "source": "Nation.Cymru",
-      "url": "https://nation.cymru/news/welsh-university-study-reveals-financial-impact-of-multiple-sclerosis/"
-    },
     {
       "id": "2026-11-08-nac-add-on-pet",
       "added": "2026-11-08",
@@ -693,6 +658,41 @@
       "summary": "The maker reports no serious side effects attributed to foralumab, an experimental nasal spray, in a safety report covering people with nonactive secondary progressive MS and other conditions. Benefit claims come from 14 people with no comparison group, so they are early.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/02/long-term-data-back-safety-experimental-nasal-spray-ms/"
+    },
+    {
+      "id": "2026-12-04-uppsala-rituximab-progression",
+      "added": "2026-12-04",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/03/2026",
+      "title": "Swedish registry: MS can worsen over 10 years even without relapses",
+      "summary": "In more than 3,000 people with relapsing MS on rituximab, about 9 in 10 had no relapses at 10 years, but disability worsened in an estimated 34%. Most worsening happened without relapses or new MRI changes.",
+      "why": "Rituximab is used off-label for MS in Sweden. The figures are model estimates from one country's registry.",
+      "source": "Medical Xpress (Uppsala University)",
+      "url": "https://medicalxpress.com/news/2026-12-ms-effective-treatment.html"
+    },
+    {
+      "id": "2026-12-04-gut-bacteria-reanalysis",
+      "added": "2026-12-04",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/03/2026",
+      "title": "Reanalysis finds fewer helpful gut bacteria in people with MS",
+      "summary": "After adjusting for stool moisture and bacteria counts, people with MS had fewer Bacteroides and two butyrate-producing bacteria in a Belgian study of 228 people with MS. This is a link, not proof of cause.",
+      "why": "The researchers did not advise taking probiotics for MS based on these results.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/people-ms-lack-key-beneficial-gut-bacteria-new-analysis/"
+    },
+    {
+      "id": "2026-12-04-cladribine-cognition-small-year",
+      "added": "2026-12-04",
+      "order": 3,
+      "tag": "Treatment",
+      "when": "12/03/2026",
+      "title": "Thinking skills stayed stable for a year on cladribine in a very small study",
+      "summary": "In 14 adults with MS at one U.S. center, thinking test scores did not decline over one year of cladribine. The study was small, had no comparison group and was funded by the drug's maker.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/"
     }
   ]
 }

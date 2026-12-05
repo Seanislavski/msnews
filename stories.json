@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2026-12-04",
-  "lastChecked": "2026-12-04",
+  "lastUpdated": "2026-12-05",
+  "lastChecked": "2026-12-05",
   "stories": [
-    {
-      "id": "2026-11-08-nac-add-on-pet",
-      "added": "2026-11-08",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/02/2026",
-      "title": "Antioxidant add-on NAC linked to better outcomes in an early MS study",
-      "summary": "Jefferson University researchers added N-acetylcysteine (NAC), an antioxidant supplement, to people's usual MS treatment and report better outcomes in most. Brain scans also showed better connection between brain regions. The team says larger studies are needed.",
-      "source": "EurekAlert (Thomas Jefferson University)",
-      "url": "https://www.eurekalert.org/news-releases/1150185"
-    },
-    {
-      "id": "2026-11-10-lubricant-exposure-ms-odds",
-      "added": "2026-11-10",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/04/2026",
-      "title": "Workplace exposure to petroleum-based lubricants linked to higher MS odds",
-      "summary": "A Swedish study of about 2,900 people with MS and 6,100 without found those who reported job exposure to oils and lubricants had 38% higher odds of MS. It is a link, not proof, and exposure was self-reported.",
-      "why": "It adds to research on workplace and environmental factors, but it does not show that lubricants cause MS.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/09/petroleum-based-lubricant-exposure-linked-higher-ms-odds/"
-    },
     {
       "id": "2026-11-11-low-fat-diet-fatigue",
       "added": "2026-11-11",
@@ -693,6 +670,29 @@
       "summary": "In 14 adults with MS at one U.S. center, thinking test scores did not decline over one year of cladribine. The study was small, had no comparison group and was funded by the drug's maker.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/"
+    },
+    {
+      "id": "2026-12-05-rituximab-dosing-yearly",
+      "added": "2026-12-05",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/04/2026",
+      "title": "Yearly rituximab worked as well as every 6 months in a Swedish trial",
+      "summary": "In a randomized trial of about 200 adults with relapsing MS, 85% on yearly dosing and 87% on 6-month dosing stayed free of disease activity. Serious infections were not clearly lower with the longer gap. Rituximab is used off-label for MS.",
+      "why": "Shows that dosing schedules for this off-label drug are being tested; talk with your own neurologist about any schedule.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/"
+    },
+    {
+      "id": "2026-12-05-vagus-nerve-mice",
+      "added": "2026-12-05",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/04/2026",
+      "title": "Blocking vagus nerve signals eased MS-like disease in mice",
+      "summary": "In mice with an MS-like disease, disrupting vagus nerve signaling made disease milder and moved inflammatory immune cells into the gut. It is lab work only, and it is not known whether this happens in people with MS.",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-vagus-nerve-disruption-shifts-immune.html"
     }
   ]
 }

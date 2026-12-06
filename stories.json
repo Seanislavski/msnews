@@ -1,31 +1,7 @@
 {
-  "lastUpdated": "2026-12-05",
-  "lastChecked": "2026-12-05",
+  "lastUpdated": "2026-12-06",
+  "lastChecked": "2026-12-06",
   "stories": [
-    {
-      "id": "2026-11-11-low-fat-diet-fatigue",
-      "added": "2026-11-11",
-      "order": 1,
-      "tag": "Living with MS",
-      "when": "11/10/2026",
-      "title": "Low-fat diet and fatigue in MS: small trial analysis",
-      "summary": "In a small four-month trial of 27 adults, fatigue scores improved in both the low-fat diet and usual-diet groups, and the difference between them could be chance. Changes in fat-related blood markers tracked with less fatigue.",
-      "why": "Diet is not a proven fatigue treatment yet; larger studies are needed.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/10/low-fat-diet-potentially-reduces-fatigue-ms-trial-analysis-suggests/"
-    },
-    {
-      "id": "2026-11-11-decline-cognitive-testing",
-      "added": "2026-11-11",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/10/2026",
-      "title": "Why some people with MS turn down thinking tests",
-      "summary": "In one Canadian clinic, about 15% of 334 adults with MS declined free cognitive testing. Those with progressive MS or anxiety-related conditions were more likely to decline, as were those who did not report memory worries.",
-      "why": "Skipped testing can leave thinking changes unnoticed.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/10/people-ms-may-decline-cognitive-testing-study-finds/"
-    },
     {
       "id": "2026-11-11-dutch-biogen-tysabri-test",
       "added": "2026-11-11",
@@ -693,6 +669,29 @@
       "summary": "In mice with an MS-like disease, disrupting vagus nerve signaling made disease milder and moved inflammatory immune cells into the gut. It is lab work only, and it is not known whether this happens in people with MS.",
       "source": "Medical Xpress",
       "url": "https://medicalxpress.com/news/2026-12-vagus-nerve-disruption-shifts-immune.html"
+    },
+    {
+      "id": "2026-12-06-mouse-models-myelin-repair",
+      "added": "2026-12-06",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/05/2026",
+      "title": "Two common mouse models of myelin damage differ more than expected",
+      "summary": "Researchers compared two lab models used to study myelin loss and repair, and checked both against tissue from people with MS. The models show different gene activity, so each fits different research questions.",
+      "why": "It may help scientists pick better lab models when testing future repair treatments.",
+      "source": "ScienceDaily",
+      "url": "https://sciencedaily.com/releases/2026/11/261129014732.htm"
+    },
+    {
+      "id": "2026-12-06-cando-ms-emerging-therapies-webinar",
+      "added": "2026-12-06",
+      "order": 2,
+      "tag": "Events",
+      "when": "12/09/2026",
+      "title": "Online talk Wednesday: MS research update on emerging therapies",
+      "summary": "Can Do MS hosts a one-hour virtual webinar on Dec. 9 at 7:00 pm Eastern about new treatments, trial updates and personalized medicine. Registration is required; cost is not listed on the page.",
+      "source": "Can Do MS",
+      "url": "https://cando-ms.org/event/emerging-therapies-multiple-sclerosis-research-update-2/"
     }
   ]
 }

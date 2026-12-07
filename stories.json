@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2026-12-06",
-  "lastChecked": "2026-12-06",
+  "lastUpdated": "2026-12-07",
+  "lastChecked": "2026-12-07",
   "stories": [
-    {
-      "id": "2026-11-11-dutch-biogen-tysabri-test",
-      "added": "2026-11-11",
-      "order": 3,
-      "tag": "Treatment",
-      "when": "11/10/2026",
-      "title": "Dutch regulator probes Biogen over Tysabri safety test access",
-      "summary": "The Netherlands' competition authority is examining whether Biogen unfairly kept a Tysabri safety-screening test from patients taking rival drugs, such as a biosimilar. This is an investigation, not a finding.",
-      "source": "STAT",
-      "url": "https://statnews.com/pharmalot/2026/11/10/dutch-antitrust-regulators-probe-biogen-over-multiple-sclerosis-drug-test"
-    },
     {
       "id": "2026-11-12-telerehab-vs-home-exercise",
       "added": "2026-11-12",
@@ -692,6 +681,18 @@
       "summary": "Can Do MS hosts a one-hour virtual webinar on Dec. 9 at 7:00 pm Eastern about new treatments, trial updates and personalized medicine. Registration is required; cost is not listed on the page.",
       "source": "Can Do MS",
       "url": "https://cando-ms.org/event/emerging-therapies-multiple-sclerosis-research-update-2/"
+    },
+    {
+      "id": "2026-12-07-negative-pressure-leg-spasticity",
+      "added": "2026-12-07",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/03/2026",
+      "title": "Home leg-pressure device linked to less MS spasticity in small study",
+      "summary": "In a small study of 41 adults with MS, using a home device that applies gentle negative pressure to one lower leg for an hour a day was linked to less self-reported stiffness, pain and sleep trouble over seven months. There was no comparison group, and muscle tone and walking tests did not change.",
+      "why": "It is early, but it looks at stiffness and pain that many people live with.",
+      "source": "Bioengineer.org (reporting a Neurology and Therapy study)",
+      "url": "https://bioengineer.org/daily-negative-pressure-linked-to-lower-ms-spasticity-in-extension-study/"
     }
   ]
 }

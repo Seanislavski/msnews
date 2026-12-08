@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2026-12-07",
-  "lastChecked": "2026-12-07",
+  "lastUpdated": "2026-12-08",
+  "lastChecked": "2026-12-08",
   "stories": [
-    {
-      "id": "2026-11-12-telerehab-vs-home-exercise",
-      "added": "2026-11-12",
-      "order": 1,
-      "tag": "Research",
-      "when": "10/31/2026",
-      "title": "Remote rehab did not beat home exercise for MS in a review",
-      "summary": "A review pooled five trials and found video-guided remote rehabilitation did no better than home exercise for physical function, balance or quality of life. The authors say the evidence is thin and more good trials are needed.",
-      "why": "Home exercise may work about as well as remote rehab programs.",
-      "source": "EMJ",
-      "url": "https://www.emjreviews.com/?p=586815"
-    },
-    {
-      "id": "2026-11-12-column-ms-story-no-neat-ending",
-      "added": "2026-11-12",
-      "order": 2,
-      "tag": "Living with MS",
-      "when": "11/11/2026",
-      "title": "Column: an MS story doesn't need a neat ending",
-      "summary": "A columnist who lives with MS writes that hard experiences don't have to be turned into life lessons. This is a personal opinion piece, not research.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/columns/2026/11/11/giving-ourselves-permission-have-ms-story-without-neat-ending/"
-    },
     {
       "id": "2026-11-13-early-start-ocrevus-10-year",
       "added": "2026-11-13",
@@ -693,6 +670,30 @@
       "why": "It is early, but it looks at stiffness and pain that many people live with.",
       "source": "Bioengineer.org (reporting a Neurology and Therapy study)",
       "url": "https://bioengineer.org/daily-negative-pressure-linked-to-lower-ms-spasticity-in-extension-study/"
+    },
+    {
+      "id": "2026-12-08-sarm1-axons-mice",
+      "added": "2026-12-08",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/07/2026",
+      "title": "Blocking a protein called SARM1 protected nerve fibers in mice",
+      "summary": "In mice with MS-like disease, blocking SARM1 kept nerve fibers from being lost, but it did not calm inflammation. The researchers say it would likely be paired with current MS drugs.",
+      "why": "It points to a possible way to protect nerves, but it has not been tested in people with MS.",
+      "source": "UC Riverside News",
+      "url": "https://news.ucr.edu/articles/2026/12/07/how-nerve-fibers-can-be-protected-multiple-sclerosis"
+    },
+    {
+      "id": "2026-12-08-ebv-antibodies-ms-mogad",
+      "added": "2026-12-08",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/07/2026",
+      "title": "Epstein-Barr antibody levels higher in MS than in a related disease",
+      "summary": "A South Korean study of 130 people with MS found higher levels of one Epstein-Barr virus antibody than in 125 people with MOGAD or in a comparison group. Almost everyone in all groups had been infected before.",
+      "why": "It is a link, not proof, and adds data from a population studied less often.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/07/epstein-barr-antibody-response-stronger-ms-mogad/"
     }
   ]
 }

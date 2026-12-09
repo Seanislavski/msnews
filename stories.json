@@ -1,53 +1,7 @@
 {
-  "lastUpdated": "2026-12-08",
-  "lastChecked": "2026-12-08",
+  "lastUpdated": "2026-12-09",
+  "lastChecked": "2026-12-09",
   "stories": [
-    {
-      "id": "2026-11-13-early-start-ocrevus-10-year",
-      "added": "2026-11-13",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "11/12/2026",
-      "title": "Starting Ocrevus early linked to less disability over 10 years",
-      "summary": "A company-funded 10-year follow-up of two large trials in relapsing MS found people who started Ocrevus right away had a 24% lower risk of confirmed disability progression than those who started two years later. No new safety concerns appeared.",
-      "why": "Suggests timing of treatment may matter, but this is a follow-up analysis, not a new trial.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/12/early-start-approved-ms-drug-trial-limits-10-year-disability-progression/"
-    },
-    {
-      "id": "2026-11-13-mri-myelin-repair-signs",
-      "added": "2026-11-13",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/12/2026",
-      "title": "MRI technique may show signs of myelin repair in MS",
-      "summary": "A study from China of 145 people with MS found that rises in an MRI myelin measure inside lesions tracked with better disability scores over about a year. It was observational, a link, not proof, and the scan is not yet validated.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/12/mri-technique-may-show-signs-myelin-repair-multiple-sclerosis/"
-    },
-    {
-      "id": "2026-11-13-music-4-ms-feasibility",
-      "added": "2026-11-13",
-      "order": 3,
-      "tag": "Living with MS",
-      "when": "11/09/2026",
-      "title": "Music-based program for thinking and mood tested in small MS trial",
-      "summary": "In a small trial of 29 people with MS, a music program was found acceptable, with some hints of lower anxiety and depression. Most thinking-test differences were not statistically significant.",
-      "why": "The authors say larger trials are needed before drawing conclusions.",
-      "source": "International Journal of MS Care (PMC)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13746995"
-    },
-    {
-      "id": "2026-11-13-menopause-ms-guest-voice",
-      "added": "2026-11-13",
-      "order": 4,
-      "tag": "Living with MS",
-      "when": "11/12/2026",
-      "title": "Column: why we need more research on menopause and MS",
-      "summary": "A reader-written opinion column by a woman with MS argues that little research looks at how menopause affects MS symptoms and treatment. She calls for neurologists and gynecologists to talk more.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/guest-voice/2026/11/12/guest-voice-why-we-need-more-research-menopause/"
-    },
     {
       "id": "2026-11-14-family-education-program",
       "added": "2026-11-14",
@@ -694,6 +648,51 @@
       "why": "It is a link, not proof, and adds data from a population studied less often.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/07/epstein-barr-antibody-response-stronger-ms-mogad/"
+    },
+    {
+      "id": "2026-12-09-cardio-fitness-brain-volume",
+      "added": "2026-12-09",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/08/2026",
+      "title": "Fitter children with MS had larger brain volume in small study",
+      "summary": "A study of 33 children and teens with MS found higher fitness went with greater brain volume and fewer lesions. It shows a link, not proof that fitness protects the brain.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/08/cardio-fitness-levels-tied-brain-volume-young-ms-patients/"
+    },
+    {
+      "id": "2026-12-09-myelin-clearing-cells-repair",
+      "added": "2026-12-09",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/08/2026",
+      "title": "Lab study: cleanup immune cells may block myelin repair",
+      "summary": "In lab experiments on human cells, immune cells that clear myelin debris released substances that harmed myelin-making cells. This happened with myelin from people with MS.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/08/myelin-clearing-immune-cells-stall-cells-needed-repair/"
+    },
+    {
+      "id": "2026-12-09-australia-lifetime-model",
+      "added": "2026-12-09",
+      "order": 3,
+      "tag": "Research",
+      "when": "11/21/2026",
+      "title": "Australian model estimates MS lifetime effects on life span and cost",
+      "summary": "A computer simulation of Australian women with MS estimated about 6.8 fewer years of life than the general population. This is a model, not a trial, and the estimate is 1.5 years better than an older model.",
+      "source": "Bioengineer.org (reporting a PharmacoEconomics Open paper)",
+      "url": "https://bioengineer.org/updated-australian-model-forecasts-lifetime-progression-and-costs-of-multiple-sclerosis/"
+    },
+    {
+      "id": "2026-12-09-msaa-discoveries-today",
+      "added": "2026-12-09",
+      "order": 4,
+      "tag": "Living with MS",
+      "when": "12/08/2026",
+      "title": "MSAA joins TV segment on making MS care easier to reach",
+      "summary": "MSAA announced a segment on the TV series Discoveries Today about technology and teamwork in MS care. It also introduces its Multiple Sclerosis Implementation Network.",
+      "why": "Shows where MS groups are working to close gaps in access to care.",
+      "source": "MSAA",
+      "url": "https://mymsaa.org/news/explore-how-innovation-and-collaboration-are-advancing-care-for-people-living-with-multiple-sclerosis/"
     }
   ]
 }

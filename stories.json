@@ -1,43 +1,7 @@
 {
-  "lastUpdated": "2026-12-09",
-  "lastChecked": "2026-12-09",
+  "lastUpdated": "2026-12-10",
+  "lastChecked": "2026-12-10",
   "stories": [
-    {
-      "id": "2026-11-14-family-education-program",
-      "added": "2026-11-14",
-      "order": 1,
-      "tag": "Living with MS",
-      "when": "11/13/2026",
-      "title": "Family-focused education program improved well-being in small Iranian trial",
-      "summary": "In a randomized trial of 70 people with MS and their caregivers in Iran, pairs who took a family-centered program had bigger gains in healthy habits and well-being than pairs given a booklet. The gains were still seen 2 months later.",
-      "why": "It suggests that involving family in MS self-care may help, though this was a small study from one center.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/13/family-focused-ms-education-program-boosts-patient-mental-health/"
-    },
-    {
-      "id": "2026-11-14-ny-forum-unmet-needs",
-      "added": "2026-11-14",
-      "order": 2,
-      "tag": "Treatment",
-      "when": "11/11/2026",
-      "title": "MS specialists discuss gaps in care and what is next",
-      "summary": "At a clinical forum, MS specialists said strong drugs control relapses but may not stop disability from building up. They saw CAR-T cell therapy as promising but noted open safety questions. This is expert opinion, not a new study.",
-      "why": "Symptoms like bladder trouble, vertigo and vision problems were named as priorities that patients care about.",
-      "source": "NeurologyLive",
-      "url": "https://www.neurologylive.com/view/new-york-forum-tackles-unmet-needs-multiple-sclerosis-care"
-    },
-    {
-      "id": "2026-11-15-ms-atrophy-starts-in-brain-hubs",
-      "added": "2026-11-15",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/11/2026",
-      "title": "Brain shrinkage in MS appears to start in busy hub regions",
-      "summary": "An MRI study of 2,187 people with MS found tissue loss begins in highly connected brain areas, then spreads along linked pathways. Network measures from standard MRI also helped predict later shrinkage.",
-      "why": "It may one day help doctors spot who is at risk of more brain volume loss.",
-      "source": "Neuroscience News",
-      "url": "https://neurosciencenews.com/multiple-sclerosis-atrophy-neural-hubs-32406/"
-    },
     {
       "id": "2026-11-15-myelin-repair-lessons",
       "added": "2026-11-15",
@@ -693,6 +657,42 @@
       "why": "Shows where MS groups are working to close gaps in access to care.",
       "source": "MSAA",
       "url": "https://mymsaa.org/news/explore-how-innovation-and-collaboration-are-advancing-care-for-people-living-with-multiple-sclerosis/"
+    },
+    {
+      "id": "2026-12-10-vidofludimus-phase3-fails",
+      "added": "2026-12-10",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/09/2026",
+      "title": "Daily pill vidofludimus missed its main goal in two large trials",
+      "summary": "In two phase 3 trials of 2,221 people with relapsing MS, the pill did not significantly delay first relapse compared with placebo. The company, Immunic, is ending its development for relapsing MS.",
+      "why": "Company news: no new safety concerns were reported, but the drug will not move forward for relapsing MS.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/oral-therapy-relapsing-ms-fails-meet-key-goal-phase-3-clinical-trials/"
+    },
+    {
+      "id": "2026-12-10-exercise-relapse-risk",
+      "added": "2026-12-10",
+      "order": 2,
+      "tag": "Living with MS",
+      "when": "12/08/2026",
+      "title": "Exercise may lower relapse risk in MS, pooled study finds",
+      "summary": "A review of 87 trials with about 5,000 adults found relapses in about 5% of exercisers and nearly 7% of comparison groups. Most programs were short, so long-term effects are unclear.",
+      "why": "This is a link from pooled trials, not proof that exercise prevents relapses.",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-lessens-relapse-multiple-sclerosis.html"
+    },
+    {
+      "id": "2026-12-10-fgf-myelin-cells-nature",
+      "added": "2026-12-10",
+      "order": 3,
+      "tag": "Research",
+      "when": "12/09/2026",
+      "title": "Lab study: one protein can turn myelin-making cells harmful",
+      "summary": "Stanford researchers found, mainly in mice and lab-grown cells, that the protein FGF can make myelin-making cells start breaking down myelin. The change reversed when FGF signals were removed.",
+      "why": "This is early lab work; it is not yet known if it will lead to a treatment.",
+      "source": "News-Medical",
+      "url": "https://www.news-medical.net/news/20261209/Reversing-rogue-brain-cells-offers-new-hope-for-multiple-sclerosis.aspx"
     }
   ]
 }

@@ -1,42 +1,7 @@
 {
-  "lastUpdated": "2026-12-10",
-  "lastChecked": "2026-12-10",
+  "lastUpdated": "2026-12-11",
+  "lastChecked": "2026-12-11",
   "stories": [
-    {
-      "id": "2026-11-15-myelin-repair-lessons",
-      "added": "2026-11-15",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/14/2026",
-      "title": "A decade of myelin-repair trials: repair seems possible, benefit not yet shown",
-      "summary": "A Cambridge researcher says trials suggest myelin can be repaired in people, but clear gains in daily function have not been shown yet. He calls for more sensitive measures, earlier enrollment and longer follow-up.",
-      "source": "NeurologyLive",
-      "url": "https://www.neurologylive.com/view/myelin-repair-research-ms-lessons-clinical-trials-road-ahead"
-    },
-    {
-      "id": "2026-11-16-cognition-podcast-processing-speed",
-      "added": "2026-11-16",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/13/2026",
-      "title": "Expert: thinking changes in MS may be more than slow processing speed",
-      "summary": "In a podcast, a Mount Sinai neuropsychologist said earlier diagnosis and better drugs may have changed how thinking problems look in MS. Word-finding and memory trouble are often reported even when speed tests fall in the normal range.",
-      "why": "It supports taking brain fog and word-finding trouble seriously and mentioning them to your care team.",
-      "source": "NeurologyLive",
-      "url": "https://www.neurologylive.com/view/episode-179-cognitive-changes-ms-rethinking-processing-speed-memory"
-    },
-    {
-      "id": "2026-11-17-cholesterol-progressive-ms",
-      "added": "2026-11-17",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/16/2026",
-      "title": "Cholesterol and inflammation markers tied to disability in progressive MS",
-      "summary": "In a study of 106 people with progressive MS, those who could no longer walk had lower HDL (\"good\") cholesterol and higher inflammation markers than those who could still walk. It is a link, not proof of cause.",
-      "why": "It may help researchers find blood markers of worsening disability.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/16/cholesterol-inflammation-shifts-tied-disability-progressive-ms/"
-    },
     {
       "id": "2026-11-17-privosegtor-ind",
       "added": "2026-11-17",
@@ -693,6 +658,41 @@
       "why": "This is early lab work; it is not yet known if it will lead to a treatment.",
       "source": "News-Medical",
       "url": "https://www.news-medical.net/news/20261209/Reversing-rogue-brain-cells-offers-new-hope-for-multiple-sclerosis.aspx"
+    },
+    {
+      "id": "2026-12-11-magnetic-stimulation-cognition",
+      "added": "2026-12-11",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/10/2026",
+      "title": "Magnetic brain stimulation gave only a short thinking boost in MS",
+      "summary": "In a small Egyptian trial of 45 people with MS, two weeks of magnetic stimulation improved attention, speed and memory right after treatment. The gains were gone by three months.",
+      "why": "It shows the approach is not yet a lasting fix for thinking problems.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/10/noninvasive-magnetic-stimulation-offers-brief-cognitive-boost-ms/"
+    },
+    {
+      "id": "2026-12-11-ginseng-review",
+      "added": "2026-12-11",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/10/2026",
+      "title": "Ginseng helped MS-like disease in animals, but not clearly in people",
+      "summary": "A review found ginseng reduced inflammation and myelin damage in animal studies. Two small human trials of 110 people, mostly about fatigue, showed no clear combined benefit.",
+      "why": "Talk with your care team before trying any supplement.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/10/asian-ginseng-shows-promise-ms-animal-models-people/"
+    },
+    {
+      "id": "2026-12-11-tasronetide-fast-track",
+      "added": "2026-12-11",
+      "order": 3,
+      "tag": "Treatment",
+      "when": "12/10/2026",
+      "title": "FDA gives Fast Track status to experimental MS drug tasronetide",
+      "summary": "Company news: the FDA granted Fast Track status to tasronetide for relapsing MS. The drug has finished an early Phase 1 trial and is not approved.",
+      "source": "BioSpace (company press release)",
+      "url": "https://www.biospace.com/press-releases/find-therapeutics-announces-fda-fast-track-designation-for-tasronetide-ftx-101-for-relapsing-forms-of-multiple-sclerosis"
     }
   ]
 }

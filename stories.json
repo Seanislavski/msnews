@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2026-12-11",
-  "lastChecked": "2026-12-11",
+  "lastUpdated": "2026-12-12",
+  "lastChecked": "2026-12-12",
   "stories": [
-    {
-      "id": "2026-11-17-privosegtor-ind",
-      "added": "2026-11-17",
-      "order": 2,
-      "tag": "Treatment",
-      "when": "11/16/2026",
-      "title": "FDA clears testing of privosegtor for acute MS relapses",
-      "summary": "Company news: Oculis says the FDA cleared it to begin studying the experimental drug privosegtor for sudden MS relapses. It is not approved, and earlier results came from optic neuritis, not MS relapse trials.",
-      "source": "BioSpace (company press release)",
-      "url": "https://www.biospace.com/press-releases/oculis-announces-fda-ind-clearance-enabling-acceleration-of-privosegtor-development-program-in-acute-multiple-sclerosis-relapses"
-    },
     {
       "id": "2026-11-18-familact-fatigue",
       "added": "2026-11-18",
@@ -693,6 +682,18 @@
       "summary": "Company news: the FDA granted Fast Track status to tasronetide for relapsing MS. The drug has finished an early Phase 1 trial and is not approved.",
       "source": "BioSpace (company press release)",
       "url": "https://www.biospace.com/press-releases/find-therapeutics-announces-fda-fast-track-designation-for-tasronetide-ftx-101-for-relapsing-forms-of-multiple-sclerosis"
+    },
+    {
+      "id": "2026-12-12-gut-mucus-goblet-cells",
+      "added": "2026-12-12",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/11/2026",
+      "title": "Weaker gut mucus layer linked to MS in small study and mice",
+      "summary": "In gut samples from 20 people with MS and 20 without, cells that make protective mucus were less active in MS. In mice, breaking down gut mucus made MS-like disease worse. The human study was small and shows a link, not proof.",
+      "why": "It is early work, but it adds to research on how the gut and immune system may connect to MS.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/11/gut-mucus-issues-potentially-contribute-ms-brain-damage-study-suggests/"
     }
   ]
 }

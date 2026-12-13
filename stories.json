@@ -1,42 +1,7 @@
 {
-  "lastUpdated": "2026-12-12",
-  "lastChecked": "2026-12-12",
+  "lastUpdated": "2026-12-13",
+  "lastChecked": "2026-12-13",
   "stories": [
-    {
-      "id": "2026-11-18-familact-fatigue",
-      "added": "2026-11-18",
-      "order": 1,
-      "tag": "Living with MS",
-      "when": "11/17/2026",
-      "title": "Probiotic supplement may ease MS fatigue in small Iranian trial",
-      "summary": "In a small trial of 54 adults with relapsing MS, fatigue rose less over 30 days in people taking a probiotic and prebiotic mix than in those taking placebo.",
-      "why": "Fatigue is a common MS symptom, but this was small and short, so larger studies are needed.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/17/daily-supplement-help-ease-ms-fatigue-small-trial-suggests/"
-    },
-    {
-      "id": "2026-11-18-gv300-myelin-mice",
-      "added": "2026-11-18",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/17/2026",
-      "title": "Experimental pill GV300 helped repair myelin in mice",
-      "summary": "In mice, the ROCK2-blocking drug GV300 lowered inflammation and nerve-covering damage and supported repair. This is company news from lab work, with no human results yet.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/17/experimental-therapy-helps-repair-damaged-myelin-mice/"
-    },
-    {
-      "id": "2026-11-18-msaa-insurance-2027",
-      "added": "2026-11-18",
-      "order": 3,
-      "tag": "Living with MS",
-      "when": "11/17/2026",
-      "title": "Health insurance changes in 2027 may affect people with MS",
-      "summary": "MSAA outlines changes to Medicaid and Medicare, including a $2,400 Medicare drug cap and new Medicaid renewal rules, many starting January 1, 2027.",
-      "why": "Open enrollment is a good time to review your coverage.",
-      "source": "MS Association of America",
-      "url": "https://mymsaa.org/news/insurance-changes-coming-for-the-ms-community-in-2027/"
-    },
     {
       "id": "2026-11-19-cladribine-cognition-4yr",
       "added": "2026-11-19",
@@ -694,6 +659,40 @@
       "why": "It is early work, but it adds to research on how the gut and immune system may connect to MS.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/11/gut-mucus-issues-potentially-contribute-ms-brain-damage-study-suggests/"
+    },
+    {
+      "id": "2026-12-13-pediatric-ofatumumab-siponimod",
+      "added": "2026-12-13",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/08/2026",
+      "title": "Two MS drugs matched fingolimod in a trial of 129 teens and children",
+      "summary": "In a phase 3 trial shown at a conference, ofatumumab and siponimod lowered relapse rates about as well as fingolimod in ages 10 to 17. Side effects were in line with adult use. The results are not yet peer reviewed.",
+      "why": "Few trials test MS drugs in children, so this adds rare evidence.",
+      "source": "Healio",
+      "url": "https://www.healio.com/news/neurology/20261208/ofatumumab-siponimod-comparable-with-fingolimod-in-pediatric-multiple-sclerosis"
+    },
+    {
+      "id": "2026-12-13-column-holiday-rest",
+      "added": "2026-12-13",
+      "order": 2,
+      "tag": "Living with MS",
+      "when": "12/09/2026",
+      "title": "Column: resting is not wasting a holiday trip with MS",
+      "summary": "A writer with MS says to plan rest into holiday travel, set realistic expectations and set boundaries. This is one personal view, not research.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/09/resting-isnt-wasting-holiday-vacation-traveling-ms/"
+    },
+    {
+      "id": "2026-12-13-eur-j-neurol-review",
+      "added": "2026-12-13",
+      "order": 3,
+      "tag": "Research",
+      "when": "12/11/2026",
+      "title": "New expert review sums up MS causes, diagnosis and treatment",
+      "summary": "A review in the European Journal of Neurology covers risk factors, the 2024 diagnosis criteria, treatments, pregnancy and future directions such as repairing myelin. It is a summary of existing research, not a new trial.",
+      "source": "European Journal of Neurology (via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857473"
     }
   ]
 }

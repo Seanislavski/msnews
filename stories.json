@@ -1,19 +1,7 @@
 {
-  "lastUpdated": "2026-12-13",
-  "lastChecked": "2026-12-13",
+  "lastUpdated": "2026-12-14",
+  "lastChecked": "2026-12-14",
   "stories": [
-    {
-      "id": "2026-11-19-cladribine-cognition-4yr",
-      "added": "2026-11-19",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/18/2026",
-      "title": "Most people on cladribine kept their thinking skills over 4 years",
-      "summary": "In a follow-up of 280 people with highly active relapsing MS, about 7 in 10 had no or minimal decline on a processing-speed test. There was no comparison group, and over a third still had new or growing MRI lesions.",
-      "why": "Shows how thinking skills held up for one MS pill, but this follow-up cannot prove the drug was the cause.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/18/ms-therapy-preserves-cognitive-function-4-years-study-shows/"
-    },
     {
       "id": "2026-11-19-ng01-expanded-access",
       "added": "2026-11-19",
@@ -693,6 +681,17 @@
       "summary": "A review in the European Journal of Neurology covers risk factors, the 2024 diagnosis criteria, treatments, pregnancy and future directions such as repairing myelin. It is a summary of existing research, not a new trial.",
       "source": "European Journal of Neurology (via PMC)",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13857473"
+    },
+    {
+      "id": "2026-12-14-brain-gray-matter-small-scan-study",
+      "added": "2026-12-14",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/14/2026",
+      "title": "Small scan study finds less gray matter in deep brain areas in MS",
+      "summary": "Brain scans of 46 people with MS and 38 healthy people showed less gray matter in two deep brain areas, the caudate and putamen. It was a small study at one hospital, and the authors say the findings are not yet a proven scan marker.",
+      "source": "Frontiers in Neurology",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1930504/full"
     }
   ]
 }

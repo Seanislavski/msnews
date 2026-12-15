@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2026-12-14",
-  "lastChecked": "2026-12-14",
+  "lastUpdated": "2026-12-15",
+  "lastChecked": "2026-12-15",
   "stories": [
-    {
-      "id": "2026-11-19-ng01-expanded-access",
-      "added": "2026-11-19",
-      "order": 2,
-      "tag": "Treatment",
-      "when": "11/17/2026",
-      "title": "FDA clears limited access to experimental cell therapy NG01 for progressive MS",
-      "summary": "Company news: the FDA cleared an expanded access program for NG01, an unapproved therapy made from a patient's own cells. It is for some people with progressive MS who cannot join trials, starting at the University of Miami.",
-      "why": "It is not approved and its evidence comes from one small earlier trial, so talk with your neurologist.",
-      "source": "BioSpace (company press release)",
-      "url": "https://www.biospace.com/press-releases/neurogenesis-bio-receives-fda-clearance-to-proceed-with-expanded-access-program-for-ng01-in-progressive-multiple-sclerosis"
-    },
-    {
-      "id": "2026-11-19-cbs-40-years-ms-brooklyn",
-      "added": "2026-11-19",
-      "order": 3,
-      "tag": "Living with MS",
-      "when": "11/16/2026",
-      "title": "Brooklyn woman marks 40 years with MS, planning her energy each day",
-      "summary": "A 79-year-old woman with secondary progressive MS describes managing fatigue, walking and vision trouble. Her neurologist says older adults need care that covers mobility, thinking and rehab, not only medicine.",
-      "source": "CBS News New York",
-      "url": "https://www.cbsnews.com/newyork/news/multiple-sclerosis-new-york-senior-brooklyn/"
-    },
     {
       "id": "2026-11-20-sexual-health-men-ms",
       "added": "2026-11-20",
@@ -692,6 +669,29 @@
       "summary": "Brain scans of 46 people with MS and 38 healthy people showed less gray matter in two deep brain areas, the caudate and putamen. It was a small study at one hospital, and the authors say the findings are not yet a proven scan marker.",
       "source": "Frontiers in Neurology",
       "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1930504/full"
+    },
+    {
+      "id": "2026-12-15-ebv-genes-ms-risk",
+      "added": "2026-12-15",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/11/2026",
+      "title": "Genes tied to lingering Epstein-Barr virus overlap with MS risk genes",
+      "summary": "A study of genetic data from over 600,000 people found that gene variants linked to long-lasting Epstein-Barr virus (EBV) overlap with variants linked to MS risk. The authors suggest MS may involve the body failing to clear EBV from certain immune cells.",
+      "why": "It is a genetic link, not proof of cause, and it does not show whether an EBV vaccine would lower MS risk.",
+      "source": "Medical Xpress (Science Immunology)",
+      "url": "https://medicalxpress.com/news/2026-12-multiple-sclerosis-route.html"
+    },
+    {
+      "id": "2026-12-15-cognition-during-relapse",
+      "added": "2026-12-15",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/15/2026",
+      "title": "Thinking problems during an MS relapse often improved within six months",
+      "summary": "In a small study of 53 people, about 15% had clear thinking impairment during a relapse and about 40% were borderline. Over six months, more than half improved on a thinking-speed test, though practice effects may explain some of that.",
+      "source": "Frontiers in Neurology",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2014034/full"
     }
   ]
 }

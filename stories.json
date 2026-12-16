@@ -1,41 +1,7 @@
 {
-  "lastUpdated": "2026-12-15",
-  "lastChecked": "2026-12-15",
+  "lastUpdated": "2026-12-16",
+  "lastChecked": "2026-12-16",
   "stories": [
-    {
-      "id": "2026-11-20-sexual-health-men-ms",
-      "added": "2026-11-20",
-      "order": 1,
-      "tag": "Living with MS",
-      "when": "11/19/2026",
-      "title": "Men with MS ranked sexual health as their top research priority",
-      "summary": "In an Australian survey of 775 men with MS, sexual function ranked first among 14 men's health topics. Sexual difficulties affect an estimated 50 to 90 percent of men with MS.",
-      "why": "It is common, and men can raise it with their care team.",
-      "source": "MS Australia",
-      "url": "https://www.msaustralia.org.au/news/sexual-health-identified-as-a-leading-health-priority-for-men-with-ms/"
-    },
-    {
-      "id": "2026-11-20-motor-fatigue-review",
-      "added": "2026-11-20",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/17/2026",
-      "title": "Review: MS fatigue may partly come from extra effort to move",
-      "summary": "Researchers reviewing existing evidence suggest that some MS fatigue comes from the motor system working harder and recovering less fully after activity. It is a review that proposes ideas to test, not a new trial.",
-      "source": "Brain (Oxford University Press)",
-      "url": "https://academic.oup.com/brain/advance-article/doi/10.1093/brain/awag408/9071128"
-    },
-    {
-      "id": "2026-11-20-furapyrrodole-mice",
-      "added": "2026-11-20",
-      "order": 3,
-      "tag": "Research",
-      "when": "11/19/2026",
-      "title": "Experimental molecule furapyrrodole aided brain repair in mice",
-      "summary": "In lab cells and mice with an MS-like condition, the molecule helped cells mature into myelin-making cells and improved movement. This is early lab work, not tested in people.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/19/scientists-identify-molecule-boost-brain-repair-ms/"
-    },
     {
       "id": "2026-11-21-autoimmune-grants",
       "added": "2026-11-21",
@@ -692,6 +658,40 @@
       "summary": "In a small study of 53 people, about 15% had clear thinking impairment during a relapse and about 40% were borderline. Over six months, more than half improved on a thinking-speed test, though practice effects may explain some of that.",
       "source": "Frontiers in Neurology",
       "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2014034/full"
+    },
+    {
+      "id": "2026-12-16-roche-progentos-deal",
+      "added": "2026-12-16",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/14/2026",
+      "title": "Roche to buy maker of experimental myelin-repair pill PRO-1562",
+      "summary": "Company news: Roche is acquiring Progentos Therapeutics in a deal worth up to $1.45 billion. The pill, PRO-1562, is meant to help myelin repair and has only just begun an early trial, first in healthy adults.",
+      "why": "It is a sign of big-company interest in repair treatments, but the drug is far from approval.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/14/roche-gains-experimental-ms-treatment-progentos-deal/"
+    },
+    {
+      "id": "2026-12-16-ms-prevention-initiative",
+      "added": "2026-12-16",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/15/2026",
+      "title": "Global MS prevention group names its top priorities",
+      "summary": "After a two-day meeting in Milan, the Global MS Prevention Initiative's science committee recommended the most important worldwide activities for preventing MS. They will be shared for community feedback.",
+      "source": "MS Australia",
+      "url": "https://www.msaustralia.org.au/news/progressing-the-global-ms-prevention-initiative-from-ideas-to-reality/"
+    },
+    {
+      "id": "2026-12-16-msaa-seasonal-stress-webinar",
+      "added": "2026-12-16",
+      "order": 3,
+      "tag": "Events",
+      "when": "12/16/2026",
+      "title": "Online talk tonight on MS and holiday stress",
+      "summary": "The MS Association of America hosts a webinar on stress during the holidays, especially after an MS diagnosis. It runs 7:00 to 8:00 PM Eastern time today.",
+      "source": "MSAA",
+      "url": "https://mymsaa.org/event/webinar-making-spirits-bright-navigating-ms-and-seasonal-stress/"
     }
   ]
 }

@@ -1,41 +1,7 @@
 {
-  "lastUpdated": "2026-12-16",
-  "lastChecked": "2026-12-16",
+  "lastUpdated": "2026-12-17",
+  "lastChecked": "2026-12-17",
   "stories": [
-    {
-      "id": "2026-11-21-autoimmune-grants",
-      "added": "2026-11-21",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/20/2026",
-      "title": "Six small grants fund studies of shared drivers of MS, lupus and diabetes",
-      "summary": "The National MS Society and two other groups will give six researchers up to $150,000 each for one-year pilot studies. The studies look at biology that may be shared by MS, type 1 diabetes and lupus.",
-      "why": "Findings in one autoimmune disease may help point to new ideas for MS.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/20/grants-fund-6-studies-shared-drivers-diabetes-lupus-ms/"
-    },
-    {
-      "id": "2026-11-21-aged-care-survey",
-      "added": "2026-11-21",
-      "order": 2,
-      "tag": "Events",
-      "when": "11/16/2026",
-      "title": "Australians with MS asked to share aged care experiences by Dec. 14",
-      "summary": "MS Australia has opened a 15 to 20 minute online survey about aged care. It will shape the group's submission to a government review of aged care reforms.",
-      "source": "MS Australia",
-      "url": "https://www.msaustralia.org.au/news/have-your-say-on-aged-care-for-people-living-with-ms/"
-    },
-    {
-      "id": "2026-11-21-dance-floor-column",
-      "added": "2026-11-21",
-      "order": 3,
-      "tag": "Living with MS",
-      "when": "11/20/2026",
-      "title": "Column: resting and acupuncture helped one woman reach the dance floor",
-      "summary": "A doctor with MS writes about severe vertigo that nearly kept her from a night out. She used acupuncture and a deliberate rest and nap to make it. This is one personal opinion piece, not research.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/columns/2026/11/20/ms-symptoms-getting-way-dance-floor-calling/"
-    },
     {
       "id": "2026-11-22-pregnancy-brain-volume",
       "added": "2026-11-22",
@@ -692,6 +658,40 @@
       "summary": "The MS Association of America hosts a webinar on stress during the holidays, especially after an MS diagnosis. It runs 7:00 to 8:00 PM Eastern time today.",
       "source": "MSAA",
       "url": "https://mymsaa.org/event/webinar-making-spirits-bright-navigating-ms-and-seasonal-stress/"
+    },
+    {
+      "id": "2026-12-17-us-ms-burden-neurology",
+      "added": "2026-12-17",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/16/2026",
+      "title": "US MS cases and deaths rose over three decades, then growth slowed",
+      "summary": "A Neurology analysis of US data from 1990 to 2021 found MS cases rose 5% and deaths rose 44%. Women had twice the burden of men, and northern and mountain states had the most, though growth slowed after 2005.",
+      "why": "It shows how MS is changing across the country, though MS may be undercounted in some groups.",
+      "source": "EurekAlert (American Academy of Neurology)",
+      "url": "https://www.eurekalert.org/news-releases/1155507"
+    },
+    {
+      "id": "2026-12-17-polish-rehab-pain",
+      "added": "2026-12-17",
+      "order": 2,
+      "tag": "Living with MS",
+      "when": "12/13/2026",
+      "title": "Small Polish study links MS pain to disability and fear of movement",
+      "summary": "In 80 adults with MS, more pain went with more disability, older age and fear of moving. The study cannot show whether rehabilitation works; it only found links.",
+      "source": "Journal of Clinical Medicine (MDPI)",
+      "url": "https://www.mdpi.com/2077-0383/15/24/9786"
+    },
+    {
+      "id": "2026-12-17-column-weather-grace",
+      "added": "2026-12-17",
+      "order": 3,
+      "tag": "Living with MS",
+      "when": "12/16/2026",
+      "title": "Column: sudden weather changes worsen symptoms, so she gives herself grace",
+      "summary": "A writer with MS in Texas describes how weather swings bring fatigue and weakness. She says slowing down and changing plans is not failure.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/16/learning-give-myself-grace-symptoms-follow-changes-weather/"
     }
   ]
 }

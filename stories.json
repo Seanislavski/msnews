@@ -1,31 +1,7 @@
 {
-  "lastUpdated": "2026-12-17",
-  "lastChecked": "2026-12-17",
+  "lastUpdated": "2026-12-18",
+  "lastChecked": "2026-12-18",
   "stories": [
-    {
-      "id": "2026-11-22-pregnancy-brain-volume",
-      "added": "2026-11-22",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/18/2026",
-      "title": "Brain volume dipped after childbirth in women with MS, then mostly recovered",
-      "summary": "In 247 women with MS, total brain volume fell by about 0.9% in the first three months after childbirth and generally returned toward earlier levels within one to two years. Lesion volume did not change. The study shows a link, not proof of cause.",
-      "why": "The researchers say the dip appears to be a normal part of pregnancy rather than a sign of MS getting worse.",
-      "source": "News-Medical (Neurology Open Access study)",
-      "url": "https://www.news-medical.net/news/20261119/Pregnancy-causes-temporary-brain-volume-loss-in-multiple-sclerosis-patientsy.aspx"
-    },
-    {
-      "id": "2026-11-23-bermel-progression-gap",
-      "added": "2026-11-23",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "11/12/2026",
-      "title": "MS specialist: relapses are better controlled, progression still a gap",
-      "summary": "In an interview, Cleveland Clinic neurologist Robert Bermel said modern drugs control inflammation and relapses well, but progressive MS is still hard to treat and track. He said oral BTK inhibitors are a promising near-term option, based on early trial results.",
-      "why": "It shows where MS care is improving and where research is still needed.",
-      "source": "NeurologyLive",
-      "url": "https://www.neurologylive.com/view/headlining-current-advances-challenges-multiple-sclerosis-care"
-    },
     {
       "id": "2026-11-24-fda-nfl-blood-test",
       "added": "2026-11-24",
@@ -692,6 +668,29 @@
       "summary": "A writer with MS in Texas describes how weather swings bring fatigue and weakness. She says slowing down and changing plans is not failure.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/16/learning-give-myself-grace-symptoms-follow-changes-weather/"
+    },
+    {
+      "id": "2026-12-18-ukulele-pilot",
+      "added": "2026-12-18",
+      "order": 1,
+      "tag": "Living with MS",
+      "when": "12/17/2026",
+      "title": "Online ukulele lessons eased anxiety and low mood in small MS trial",
+      "summary": "In a small pilot trial of 29 adults with MS, 12 weeks of online ukulele lessons led to lower anxiety and depression scores than listening to music. Thinking flexibility was also better a month later.",
+      "why": "It suggests a low-cost activity that can be done from home, though larger studies are needed.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/17/online-ukulele-lessons-boost-mood-cognition-ms-pilot-trial/"
+    },
+    {
+      "id": "2026-12-18-anxiety-subtypes-argentina",
+      "added": "2026-12-18",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/17/2026",
+      "title": "Anxiety was common in a small Argentine MS survey; social anxiety most of all",
+      "summary": "In an online survey of 84 people with MS, about 42% screened positive for anxiety, and social anxiety was the most common type. Some who screened negative still had a specific type of anxiety.",
+      "source": "Sclerosis (MDPI)",
+      "url": "https://www.mdpi.com/2813-3064/4/4/37"
     }
   ]
 }

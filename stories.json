@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2026-12-18",
-  "lastChecked": "2026-12-18",
+  "lastUpdated": "2026-12-19",
+  "lastChecked": "2026-12-19",
   "stories": [
-    {
-      "id": "2026-11-24-fda-nfl-blood-test",
-      "added": "2026-11-24",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "11/23/2026",
-      "title": "FDA authorizes first blood test of neurofilament light chain for MS",
-      "summary": "The FDA granted marketing authorization to Siemens Healthineers for a blood test that measures neurofilament light chain, a sign of nerve injury. It is meant to help doctors check ongoing disease activity in adults 18 to 55 with relapsing-remitting MS. This is company news.",
-      "why": "It is meant to be used alongside exams and MRI, not instead of them.",
-      "source": "Siemens Healthineers (via BioSpace)",
-      "url": "https://www.biospace.com/press-releases/fda-grants-first-marketing-authorization-for-neurofilament-light-chain-blood-test-to-siemens-healthineers-for-use-in-multiple-sclerosis"
-    },
-    {
-      "id": "2026-11-24-inflammation-ms-risk",
-      "added": "2026-11-24",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/23/2026",
-      "title": "Chronic low-grade inflammation linked to higher MS risk in large study",
-      "summary": "In about 377,000 UK adults followed for a median of nearly 14 years, higher blood inflammation scores went with a 38% higher chance of later being diagnosed with MS. This is a link, not proof that inflammation causes MS.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/23/chronic-low-grade-inflammation-tied-higher-ms-risk-study-finds/"
-    },
     {
       "id": "2026-11-24-mstrust-ectrims-podcast",
       "added": "2026-11-24",
@@ -691,6 +668,30 @@
       "summary": "In an online survey of 84 people with MS, about 42% screened positive for anxiety, and social anxiety was the most common type. Some who screened negative still had a specific type of anxiety.",
       "source": "Sclerosis (MDPI)",
       "url": "https://www.mdpi.com/2813-3064/4/4/37"
+    },
+    {
+      "id": "2026-12-19-gnk-cells-lab",
+      "added": "2026-12-19",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/18/2026",
+      "title": "Lab study: donor cells destroyed MS-driving immune cells",
+      "summary": "In dishes, an experimental cell therapy killed immune cells that attack the brain, using blood from 101 people with MS. It has not been tested in people with MS. This is company news from the maker, Indapta.",
+      "why": "It is early work, so it is not a treatment option yet.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/18/experimental-treatment-selectively-targets-ms-driving-immune-cells/"
+    },
+    {
+      "id": "2026-12-19-brain-scans-diagnosis",
+      "added": "2026-12-19",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/17/2026",
+      "title": "Better brain scans may speed MS diagnosis and correct some misdiagnoses",
+      "summary": "A UK neurologist explains that updated diagnostic rules and a scan sign called the central vein sign help tell MS lesions from look-alike causes. This is an expert commentary, not a new trial.",
+      "why": "It says people with MS should talk to their specialist and not stop medicine on their own.",
+      "source": "Medical Xpress (The Conversation)",
+      "url": "https://medicalxpress.com/news/2026-12-brain-scans-doctors-multiple-sclerosis.html"
     }
   ]
 }

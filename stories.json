@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2026-12-19",
-  "lastChecked": "2026-12-19",
+  "lastUpdated": "2026-12-20",
+  "lastChecked": "2026-12-20",
   "stories": [
-    {
-      "id": "2026-11-24-mstrust-ectrims-podcast",
-      "added": "2026-11-24",
-      "order": 3,
-      "tag": "Events",
-      "when": "11/23/2026",
-      "title": "MS Trust podcast reviews highlights from the 2026 ECTRIMS research meeting",
-      "summary": "A podcast episode covers earlier diagnosis, preventing MS, new treatments, women's health, AI and wearables, and living well with MS.",
-      "why": "A plain-language way to catch up on this year's big research meeting.",
-      "source": "MS Trust",
-      "url": "https://mstrust.org.uk/information-support/podcasts/highlights-ectrims-2026"
-    },
-    {
-      "id": "2026-11-24-overcomingms-webinar-nov25",
-      "added": "2026-11-24",
-      "order": 4,
-      "tag": "Events",
-      "when": "11/25/2026",
-      "title": "Free online talk Wednesday on research from the 2026 ACTRIMS-ECTRIMS meeting",
-      "summary": "Overcoming MS hosts a panel on MSToronto2026 research, 7:00 to 8:15 PM GMT on November 25. It is online and aimed at both newly diagnosed people and those who have lived with MS for years.",
-      "source": "Overcoming MS (Eventbrite)",
-      "url": "https://www.eventbrite.co.uk/e/actrims-ectrims-2026-insight-into-the-latest-ms-research-tickets-2003916113038"
-    },
     {
       "id": "2026-11-25-briumvi-single-infusion-start",
       "added": "2026-11-25",
@@ -692,6 +669,29 @@
       "why": "It says people with MS should talk to their specialist and not stop medicine on their own.",
       "source": "Medical Xpress (The Conversation)",
       "url": "https://medicalxpress.com/news/2026-12-brain-scans-doctors-multiple-sclerosis.html"
+    },
+    {
+      "id": "2026-12-20-turkey-pediatric-ms-treatment-review",
+      "added": "2026-12-20",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/18/2026",
+      "title": "Children with MS in Turkey: treatment shifted over 12 years",
+      "summary": "A review of 89 young patients at one Istanbul center found first treatment moved from injections to a daily pill. Those who stepped up to a stronger drug after disease activity had fewer relapses, but this is an association, not proof.",
+      "why": "It shows how doctors may adjust treatment for children whose MS stays active.",
+      "source": "Children (MDPI)",
+      "url": "https://www.mdpi.com/2227-9067/13/12/1807"
+    },
+    {
+      "id": "2026-12-20-inuit-low-ms-rates-review",
+      "added": "2026-12-20",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/18/2026",
+      "title": "Why MS is rare in Inuit people: a theory review",
+      "summary": "A literature review suggests Inuit people may have few high-risk HLA genes, plus other factors like diet and sunlight. These are ideas to test, not proven causes.",
+      "source": "Texas A&M University",
+      "url": "https://stories.tamu.edu/news/2026/12/18/genetics-and-environment-may-hold-clues-to-risk-for-multiple-sclerosis"
     }
   ]
 }

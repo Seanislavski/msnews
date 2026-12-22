@@ -1,41 +1,7 @@
 {
-  "lastUpdated": "2026-12-20",
-  "lastChecked": "2026-12-21",
+  "lastUpdated": "2026-12-22",
+  "lastChecked": "2026-12-22",
   "stories": [
-    {
-      "id": "2026-11-25-briumvi-single-infusion-start",
-      "added": "2026-11-25",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "11/24/2026",
-      "title": "FDA reviewing one-infusion start for Briumvi",
-      "summary": "Company news: TG Therapeutics says the FDA accepted its request to let Briumvi treatment begin with one infusion instead of two. A decision is due by July 10, 2027, and the current two-infusion start stays in place until then.",
-      "why": "If approved, starting this MS drug could take one clinic visit fewer.",
-      "source": "BioPharm International",
-      "url": "https://biopharminternational.com/view/fda-accepts-tg-therapeutics-sbla-for-single-infusion-briumvi-initiation-in-relapsing-multiple-sclerosis"
-    },
-    {
-      "id": "2026-11-25-ocrevus-infection-older-adults",
-      "added": "2026-11-25",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/24/2026",
-      "title": "Older adults on Ocrevus had more infection hospital stays",
-      "summary": "In a records review of 1,600 people with MS aged 55 and older, those on Ocrevus were hospitalized for infections more than twice as often as those not on it. It was an observational study, so it shows a link, not proof.",
-      "source": "MS Association of America",
-      "url": "https://mymsaa.org/news/whats-new-in-ms-research-november-2026/"
-    },
-    {
-      "id": "2026-11-25-ms-australia-medications-symposium",
-      "added": "2026-11-25",
-      "order": 3,
-      "tag": "Events",
-      "when": "11/25/2026",
-      "title": "Free MS medications symposium in Melbourne today",
-      "summary": "MS Australia and the Florey Institute mark 30 years of MS drug treatments with talks on how care has changed and what is coming next. It is in person only, free, and registration is required.",
-      "source": "MS Australia",
-      "url": "https://www.msaustralia.org.au/events/symposium-2026/"
-    },
     {
       "id": "2026-11-26-ebv-mouse-genetics",
       "added": "2026-11-26",
@@ -692,6 +658,40 @@
       "summary": "A literature review suggests Inuit people may have few high-risk HLA genes, plus other factors like diet and sunlight. These are ideas to test, not proven causes.",
       "source": "Texas A&M University",
       "url": "https://stories.tamu.edu/news/2026/12/18/genetics-and-environment-may-hold-clues-to-risk-for-multiple-sclerosis"
+    },
+    {
+      "id": "2026-12-22-aging-dmt-stop",
+      "added": "2026-12-22",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/10/2026",
+      "title": "Experts: stopping MS drugs in older adults should be a shared decision",
+      "summary": "Many older adults were left out of the trials behind MS drugs, so evidence on when to continue or stop is thin. Two MS specialists say MS inflammation tends to fade with age and that stopping treatment should not be automatic.",
+      "why": "If you are older, this is a good topic to raise with your neurologist.",
+      "source": "NeurologyLive",
+      "url": "https://www.neurologylive.com/view/aging-with-ms-changes-in-disease-and-drugs"
+    },
+    {
+      "id": "2026-12-22-catalpol-lab",
+      "added": "2026-12-22",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/21/2026",
+      "title": "Lab study: plant compound protected injured nerve-like cells",
+      "summary": "Researchers combined computer analysis of MS brain data with tests on injured rat cell lines. The plant compound catalpol protected the cells, but this is early lab work and does not show it helps people.",
+      "source": "Frontiers in Immunology",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.2064162/full"
+    },
+    {
+      "id": "2026-12-22-msaa-answers",
+      "added": "2026-12-22",
+      "order": 3,
+      "tag": "Living with MS",
+      "when": "12/21/2026",
+      "title": "Blog: people with MS share a diagnosis but not a journey",
+      "summary": "A doctor who works with people after an MS diagnosis writes about the many questions that follow. She notes that symptoms, fears and needs differ from person to person.",
+      "source": "MSAA blog",
+      "url": "https://blog.mymsaa.org/the-gift-of-answers-beyond-your-ms-diagnosis/"
     }
   ]
 }

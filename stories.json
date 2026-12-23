@@ -1,42 +1,7 @@
 {
-  "lastUpdated": "2026-12-22",
-  "lastChecked": "2026-12-22",
+  "lastUpdated": "2026-12-23",
+  "lastChecked": "2026-12-23",
   "stories": [
-    {
-      "id": "2026-11-26-ebv-mouse-genetics",
-      "added": "2026-11-26",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/23/2026",
-      "title": "Mouse study: genes may shape how the body controls an EBV-like virus",
-      "summary": "In mice infected with a virus related to Epstein-Barr, strains that controlled it poorly built up virus-specific immune cells in the brain before any autoimmune disease appeared. This is mouse work, not human data.",
-      "why": "It may help explain why most people carry Epstein-Barr virus but only some develop MS.",
-      "source": "University of Vermont",
-      "url": "https://www.uvm.edu/uvmnews/news/uvm-study-offers-clues-why-epstein-barr-virus-leads-ms-some-people"
-    },
-    {
-      "id": "2026-11-26-migraine-column",
-      "added": "2026-11-26",
-      "order": 2,
-      "tag": "Living with MS",
-      "when": "11/25/2026",
-      "title": "Column: the hardest part of MS migraines is the waiting in between",
-      "summary": "A columnist with MS describes living with migraines that come and go, and the worry about when the next one will arrive. This is one person's account, not research.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/columns/2026/11/25/hardest-part-ms-migraines-living-space-between/"
-    },
-    {
-      "id": "2026-11-27-vitamin-d-fatigue-saudi",
-      "added": "2026-11-27",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/23/2026",
-      "title": "Low vitamin D common in Saudi MS group; link to fatigue confidence unclear",
-      "summary": "In 246 adults with MS in one Saudi region, about 3 in 4 with a recorded value had vitamin D below 30 ng/mL. Vitamin D showed only a weak, non-linear link to fatigue self-efficacy (confidence in managing fatigue), and not in simpler models. This is a link, not proof.",
-      "why": "The authors say vitamin D is not the main factor; work interference and body weight mattered more.",
-      "source": "PLOS ONE",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0362350"
-    },
     {
       "id": "2026-11-27-hippocampus-cognition",
       "added": "2026-11-27",
@@ -692,6 +657,40 @@
       "summary": "A doctor who works with people after an MS diagnosis writes about the many questions that follow. She notes that symptoms, fears and needs differ from person to person.",
       "source": "MSAA blog",
       "url": "https://blog.mymsaa.org/the-gift-of-answers-beyond-your-ms-diagnosis/"
+    },
+    {
+      "id": "2026-12-23-high-cholesterol-diet-mice",
+      "added": "2026-12-23",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/22/2026",
+      "title": "Lab study: high-cholesterol diet worsened MS-like disease in mice",
+      "summary": "In mice and lab-grown cells, high-fat and high-cholesterol diets pushed immune cells toward an inflammatory state and worsened MS-like disease. Blocking a protein called p300 eased it.",
+      "why": "This was not tested in people, so it does not show that changing diet would help MS.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/22/high-cholesterol-diet-may-fuel-inflammation-ms-mouse-study/"
+    },
+    {
+      "id": "2026-12-23-fgf-myelin-damage-cells",
+      "added": "2026-12-23",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/21/2026",
+      "title": "Lab study: two signals may push myelin-making cells to harm myelin",
+      "summary": "In lab dishes and mice, two molecules (FGF1 and FGF2) turned myelin-making cells into a harmful state, and blocking them reversed it. MS brain tissue data showed similar patterns.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/21/reversible-cell-shift-drive-myelin-damage-ms-study-finds/"
+    },
+    {
+      "id": "2026-12-23-column-resilience-practices",
+      "added": "2026-12-23",
+      "order": 3,
+      "tag": "Living with MS",
+      "when": "12/22/2026",
+      "title": "Column: a dietitian with MS on protecting the habits that keep her well",
+      "summary": "A columnist with MS writes that a busy year left her neglecting exercise, nutrition and rest, and that she plans to set firmer limits in the new year.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/22/learning-not-neglect-practices-allow-me-be-resilient/"
     }
   ]
 }

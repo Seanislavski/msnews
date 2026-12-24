@@ -1,41 +1,7 @@
 {
-  "lastUpdated": "2026-12-23",
-  "lastChecked": "2026-12-23",
+  "lastUpdated": "2026-12-24",
+  "lastChecked": "2026-12-24",
   "stories": [
-    {
-      "id": "2026-11-27-hippocampus-cognition",
-      "added": "2026-11-27",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/25/2026",
-      "title": "Smaller hippocampus linked to thinking problems in a small MS study",
-      "summary": "In a small MRI study of 20 people with MS and 23 without, MS was tied to smaller hippocampal areas and higher brain \"entropy\" (a measure of signal irregularity). Both tracked with lower thinking-test scores. It is a link at one point in time, not proof of cause.",
-      "source": "Scienmag (Journal of Translational Medicine study)",
-      "url": "https://scienmag.com/multiple-sclerosis-cognitive-deficits-linked-to-hippocampal-volume-loss-and-elevated-entropy/"
-    },
-    {
-      "id": "2026-11-28-gut-bacteria-counts",
-      "added": "2026-11-28",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/24/2026",
-      "title": "Counting gut bacteria points to markers linked with MS",
-      "summary": "Belgian researchers adjusted for how fast food moves through the gut and found some helpful-type bacteria were less common in people with MS. These are links, not proof of cause.",
-      "why": "The researchers advise against taking probiotics based on these results.",
-      "source": "EurekAlert (VUB, VIB-KU Leuven)",
-      "url": "https://www.eurekalert.org/news-releases/1153206"
-    },
-    {
-      "id": "2026-11-28-exercise-gut-bacteria-kids",
-      "added": "2026-11-28",
-      "order": 2,
-      "tag": "Research",
-      "when": "11/23/2026",
-      "title": "Active children with MS had different gut bacteria in small study",
-      "summary": "In 113 young people, those with pediatric-onset MS who were more active had more of some gut bacteria such as Roseburia. Activity was self-reported, and the study cannot show cause and effect.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/23/exercise-influence-gut-bacteria-children-ms-study-finds/"
-    },
     {
       "id": "2026-11-29-endms-conference-saskatoon",
       "added": "2026-11-29",
@@ -691,6 +657,41 @@
       "summary": "A columnist with MS writes that a busy year left her neglecting exercise, nutrition and rest, and that she plans to set firmer limits in the new year.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/22/learning-not-neglect-practices-allow-me-be-resilient/"
+    },
+    {
+      "id": "2026-12-24-ebv-relapse-immune",
+      "added": "2026-12-24",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/23/2026",
+      "title": "Relapses tied to broad immune activation, not just Epstein-Barr virus",
+      "summary": "In a very small French study of five people with MS, immune cells that recognize Epstein-Barr virus rose after relapses, but so did cells aimed at other germs. The authors say this points to a widespread immune boost.",
+      "why": "It adds to the debate about how Epstein-Barr virus relates to MS, but five people is too few to settle it.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/23/study-links-ms-relapses-immune-activation-beyond-ebv-cells/"
+    },
+    {
+      "id": "2026-12-24-nrspms-pain-cost",
+      "added": "2026-12-24",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/21/2026",
+      "title": "US study: nonrelapsing secondary progressive MS brings more pain, spasticity and cost",
+      "summary": "Researchers compared 856 people with nonrelapsing secondary progressive MS to 856 people without MS. Spasticity (9.3% vs 4.2%), nerve pain and health costs were all higher in the MS group.",
+      "why": "It is a link from insurance records, not proof of cause, but it shows how heavy symptoms can be in this type of MS.",
+      "source": "ClinicoEconomics and Outcomes Research (Dove Medical Press)",
+      "url": "https://www.dovepress.com/clinical-and-economic-burden-in-people-with-nonrelapsing-secondary-pro-peer-reviewed-fulltext-article-CEOR"
+    },
+    {
+      "id": "2026-12-24-column-yearly-mri",
+      "added": "2026-12-24",
+      "order": 3,
+      "tag": "Living with MS",
+      "when": "12/23/2026",
+      "title": "Column: the yearly MRI and the wait for results",
+      "summary": "A writer with MS describes the worry that builds from scheduling her yearly MRI through waiting for the results. She knows the scans matter but finds the cycle hard.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/23/yearly-mri-waiting-game-hardest-parts-ms-routine/"
     }
   ]
 }

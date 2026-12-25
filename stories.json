@@ -1,19 +1,7 @@
 {
-  "lastUpdated": "2026-12-24",
-  "lastChecked": "2026-12-24",
+  "lastUpdated": "2026-12-25",
+  "lastChecked": "2026-12-25",
   "stories": [
-    {
-      "id": "2026-11-29-endms-conference-saskatoon",
-      "added": "2026-11-29",
-      "order": 1,
-      "tag": "Events",
-      "when": "11/29/2026",
-      "title": "MS Canada's endMS Conference opens in Saskatoon today",
-      "summary": "The three-day meeting runs Nov. 29 to Dec. 2 and brings together researchers, doctors, and people affected by MS. It includes research talks, panels, and community sessions.",
-      "why": "It shows where Canadian MS research is heading.",
-      "source": "MS Canada",
-      "url": "https://mscanada.ca/endms-conference"
-    },
     {
       "id": "2026-11-30-rituximab-disability-sweden",
       "added": "2026-11-30",
@@ -692,6 +680,17 @@
       "summary": "A writer with MS describes the worry that builds from scheduling her yearly MRI through waiting for the results. She knows the scans matter but finds the cycle hard.",
       "source": "Multiple Sclerosis News Today",
       "url": "https://multiplesclerosisnewstoday.com/columns/2026/12/23/yearly-mri-waiting-game-hardest-parts-ms-routine/"
+    },
+    {
+      "id": "2026-12-25-msaa-blog-little-support",
+      "added": "2026-12-25",
+      "order": 1,
+      "tag": "Living with MS",
+      "when": "12/23/2026",
+      "title": "Blog: a couple married to MS for 56 years on the value of support",
+      "summary": "Dan and Jennifer Digmann, who have lived with MS for a combined 56 years, write that the disease rarely follows a predictable path. Their post is a personal account, not a study.",
+      "source": "MSAA MS Conversations blog",
+      "url": "https://blog.mymsaa.org/the-difference-a-little-support-can-make/"
     }
   ]
 }

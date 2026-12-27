@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2026-12-26",
-  "lastChecked": "2026-12-26",
+  "lastUpdated": "2026-12-27",
+  "lastChecked": "2026-12-27",
   "stories": [
-    {
-      "id": "2026-11-30-young-ms-timms-review",
-      "added": "2026-11-30",
-      "order": 3,
-      "tag": "Living with MS",
-      "when": "11/28/2026",
-      "title": "Opinion: young people with MS want more than to just survive",
-      "summary": "The head of a UK charity for adults aged 18 to 35 with MS says members struggle with work, energy and disability benefit assessments that overlook fluctuating symptoms. This is an opinion piece about a UK government review.",
-      "source": "The Big Issue",
-      "url": "https://bigissue.com/news/social-justice/young-people-with-ms-timms-review"
-    },
-    {
-      "id": "2026-12-01-fatigue-processing-speed",
-      "added": "2026-12-01",
-      "order": 1,
-      "tag": "Research",
-      "when": "11/30/2026",
-      "title": "Slower thinking speed may help explain MS fatigue",
-      "summary": "In a small Belgian study of 34 people with relapsing MS and 32 healthy adults, people with MS processed information more slowly and reported more long-term fatigue. When a task was matched to each person's speed, the groups did not differ on measures of tiring during the task.",
-      "why": "It suggests everyday fatigue and thinking speed may be linked, though this small study shows a link, not proof.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/30/slower-brain-processing-speed-help-explain-fatigue-ms/"
-    },
     {
       "id": "2026-12-01-cando-ms-texas-webinar",
       "added": "2026-12-01",
@@ -691,6 +668,29 @@
       "summary": "Two MS neurologists say mood is often asked about but rarely measured, and that isolation grows with age and disability. They urge doctors to ask what matters to each patient.",
       "source": "NeurologyLive",
       "url": "https://www.neurologylive.com/view/aging-with-ms-mood"
+    },
+    {
+      "id": "2026-12-27-epstein-barr-killer-t-cells",
+      "added": "2026-12-27",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/21/2026",
+      "title": "Immune cells that watch for Epstein-Barr virus act differently in MS",
+      "summary": "A Nature Communications study compared killer T cells aimed at Epstein-Barr virus in people with and without MS. A subset stayed on alert in people with MS, and its gene activity overlapped with some MS risk genes.",
+      "why": "It may help explain how the virus is linked to MS, but it does not show cause.",
+      "source": "Medical Xpress",
+      "url": "https://medicalxpress.com/news/2026-12-immune-signature-discovery-clues-multiple.html"
+    },
+    {
+      "id": "2026-12-27-untreated-rrms-hospital-costs",
+      "added": "2026-12-27",
+      "order": 2,
+      "tag": "Treatment",
+      "when": "12/23/2026",
+      "title": "US claims study: untreated relapsing MS had more hospital visits",
+      "summary": "Among about 14,200 insured US adults with relapsing-remitting MS, those with no MS drug claims were hospitalized more often (9.7% vs 4.3%). It is a link, not proof, and the drug company Sanofi funded the study.",
+      "source": "AJMC",
+      "url": "https://www.ajmc.com/view/untreated-rrms-linked-to-more-hospitalizations-lower-total-costs"
     }
   ]
 }

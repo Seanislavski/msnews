@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2026-12-27",
-  "lastChecked": "2026-12-27",
+  "lastUpdated": "2026-12-28",
+  "lastChecked": "2026-12-28",
   "stories": [
-    {
-      "id": "2026-12-01-cando-ms-texas-webinar",
-      "added": "2026-12-01",
-      "order": 2,
-      "tag": "Events",
-      "when": "12/01/2026",
-      "title": "Free webinar tonight on progressive MS and new treatments",
-      "summary": "Can Do MS is hosting a free online talk for the Texas MS community, 7:00 to 8:00 pm Eastern time today. Registration is on the event page.",
-      "source": "Can Do MS",
-      "url": "https://cando-ms.org/event/texas-ms-community-webinar-understanding-progressive-ms-and-new-treatments-for-ms/"
-    },
     {
       "id": "2026-12-02-spain-ms-mortality",
       "tag": "Research",
@@ -691,6 +680,18 @@
       "summary": "Among about 14,200 insured US adults with relapsing-remitting MS, those with no MS drug claims were hospitalized more often (9.7% vs 4.3%). It is a link, not proof, and the drug company Sanofi funded the study.",
       "source": "AJMC",
       "url": "https://www.ajmc.com/view/untreated-rrms-linked-to-more-hospitalizations-lower-total-costs"
+    },
+    {
+      "id": "2026-12-28-pira-brain-atrophy",
+      "added": "2026-12-28",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/28/2026",
+      "title": "Worsening without relapses linked to faster brain shrinkage in small study",
+      "summary": "A Polish clinic followed 131 people with relapsing MS. The 30 whose disability worsened without relapses lost brain volume faster on MRI than those who stayed stable.",
+      "why": "It is a link, not proof, but it hints that MRI measures could help catch silent progression.",
+      "source": "Frontiers in Neurology",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2065453/full"
     }
   ]
 }

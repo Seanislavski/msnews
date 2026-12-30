@@ -1,19 +1,7 @@
 {
-  "lastUpdated": "2026-12-28",
-  "lastChecked": "2026-12-29",
+  "lastUpdated": "2026-12-30",
+  "lastChecked": "2026-12-30",
   "stories": [
-    {
-      "id": "2026-12-02-spain-ms-mortality",
-      "tag": "Research",
-      "when": "12/02/2026",
-      "title": "Spanish study: people with MS still died earlier than others",
-      "summary": "Researchers followed 474 people with MS in one Basque health area and found the death rate was about 2.9 times that of the general population. Those who died were older than in an earlier local group, and the authors say this does not show better survival.",
-      "why": "It is one region with few deaths, so it cannot predict any one person's outlook.",
-      "source": "Frontiers in Neurology",
-      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.1986878/full",
-      "added": "2026-12-02",
-      "order": 1
-    },
     {
       "id": "2026-12-02-propionate-pediatric-ms",
       "tag": "Research",
@@ -692,6 +680,18 @@
       "why": "It is a link, not proof, but it hints that MRI measures could help catch silent progression.",
       "source": "Frontiers in Neurology",
       "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2026.2065453/full"
+    },
+    {
+      "id": "2026-12-30-ms-decision-aid-usability",
+      "added": "2026-12-30",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "2026",
+      "title": "Web tool to help weigh MS treatment choices tested in a very small study",
+      "summary": "German researchers built an online tool that compares six anonymized MS treatment profiles and helps users rank what matters to them. Only 3 people with MS tried it, and most found it helpful.",
+      "why": "It shows how tools may someday help people prepare for treatment talks with their doctor, but it is not yet shown to improve decisions.",
+      "source": "Scienmag (reporting a BMC Medical Informatics and Decision Making paper)",
+      "url": "https://scienmag.com/web-based-ms-decision-aid-shows-promise-in-small-usability-study/"
     }
   ]
 }

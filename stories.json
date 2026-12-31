@@ -1,18 +1,7 @@
 {
-  "lastUpdated": "2026-12-30",
-  "lastChecked": "2026-12-30",
+  "lastUpdated": "2026-12-31",
+  "lastChecked": "2026-12-31",
   "stories": [
-    {
-      "id": "2026-12-02-propionate-pediatric-ms",
-      "tag": "Research",
-      "when": "12/01/2026",
-      "title": "Gut-bacteria fatty acid tied to calmer MS in young people",
-      "summary": "In 127 teens with MS, higher blood levels of propionate, a fatty acid made by gut bacteria, went with fewer relapses and less MRI activity. This is a link, not proof, and fiber intake alone did not raise propionate much.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/01/fatty-acid-gut-bacteria-tied-ms-activity-young-patients/",
-      "added": "2026-12-02",
-      "order": 2
-    },
     {
       "id": "2026-12-02-astragalus-mice",
       "tag": "Research",
@@ -692,6 +681,18 @@
       "why": "It shows how tools may someday help people prepare for treatment talks with their doctor, but it is not yet shown to improve decisions.",
       "source": "Scienmag (reporting a BMC Medical Informatics and Decision Making paper)",
       "url": "https://scienmag.com/web-based-ms-decision-aid-shows-promise-in-small-usability-study/"
+    },
+    {
+      "id": "2026-12-31-pbac-no-ms-drug-changes",
+      "added": "2026-12-31",
+      "order": 1,
+      "tag": "Treatment",
+      "when": "12/23/2026",
+      "title": "Australia: no changes to subsidized MS drug listings for now",
+      "summary": "MS Australia says an expert advisory committee reviewing MS medicines after its December meeting recommended no changes to current subsidized listings for relapsing-remitting MS at this time.",
+      "why": "For people in Australia, it means access to listed MS medicines stays the same for now.",
+      "source": "MS Australia",
+      "url": "https://www.msaustralia.org.au/news/update-on-the-rapid-review-of-ms-medicines-no-changes-to-pbs-listings-recommended/"
     }
   ]
 }

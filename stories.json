@@ -1,41 +1,7 @@
 {
-  "lastUpdated": "2026-12-31",
-  "lastChecked": "2026-12-31",
+  "lastUpdated": "2027-01-01",
+  "lastChecked": "2027-01-01",
   "stories": [
-    {
-      "id": "2026-12-02-astragalus-mice",
-      "tag": "Research",
-      "when": "12/01/2026",
-      "title": "Plant compound protected myelin in mice",
-      "summary": "In mice with chemically induced myelin damage and in cell tests, a sugar-like compound from the astragalus plant helped preserve myelin. It is early lab work and says nothing yet about safety or benefit in people.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/01/plant-compound-protects-myelin-ms-mouse-model-study-finds/",
-      "added": "2026-12-02",
-      "order": 3
-    },
-    {
-      "id": "2026-12-03-ocrevus-sc-canada",
-      "added": "2026-12-03",
-      "order": 1,
-      "tag": "Treatment",
-      "when": "12/02/2026",
-      "title": "Health Canada approves under-the-skin Ocrevus for relapsing and primary progressive MS",
-      "summary": "Health Canada cleared an injection form of Ocrevus (ocrelizumab) for adults with relapsing-remitting or primary progressive MS. It takes about 10 minutes, versus 2 to 3.5 hours for the infusion, and is given twice a year.",
-      "why": "Another way to receive the same medicine may mean less time in the infusion chair.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/02/canada-approves-under-skin-injection-ms-types/"
-    },
-    {
-      "id": "2026-12-03-acupuncture-ms-pain-review",
-      "added": "2026-12-03",
-      "order": 2,
-      "tag": "Research",
-      "when": "12/02/2026",
-      "title": "Review: acupuncture for MS pain is plausible, but evidence is not yet enough",
-      "summary": "A review of studies on acupuncture for MS-related pain says it may work in the body in plausible ways. The authors say current clinical evidence is not enough to recommend it and call for better-controlled trials.",
-      "source": "Journal of Pain Research (Dove Medical Press)",
-      "url": "https://www.dovepress.com/acupuncture-for-multiple-sclerosis-related-pain-clinical-evidence-and--peer-reviewed-fulltext-article-JPR"
-    },
     {
       "id": "2026-12-03-foralumab-safety-report",
       "added": "2026-12-03",
@@ -693,6 +659,40 @@
       "why": "For people in Australia, it means access to listed MS medicines stays the same for now.",
       "source": "MS Australia",
       "url": "https://www.msaustralia.org.au/news/update-on-the-rapid-review-of-ms-medicines-no-changes-to-pbs-listings-recommended/"
+    },
+    {
+      "id": "2027-01-01-top10-ms-news-2026",
+      "added": "2027-01-01",
+      "order": 1,
+      "tag": "Research",
+      "when": "12/31/2026",
+      "title": "Top 10 MS news stories of 2026: gut bacteria, vitamin D and myelin repair",
+      "summary": "A year-end roundup lists the most-read 2026 stories, from gut bacteria patterns and vitamin D lab results to early trials of pills meant to repair myelin. Several items are early lab or small studies.",
+      "source": "Multiple Sclerosis News Today",
+      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/25/top-10-ms-news-stories-of-2026/"
+    },
+    {
+      "id": "2027-01-01-nmss-new-to-ms-jan-14",
+      "added": "2027-01-01",
+      "order": 2,
+      "tag": "Events",
+      "when": "01/14/2027",
+      "title": "Free online session for people new to MS, Jan. 14",
+      "summary": "The National MS Society hosts a 75-minute virtual session at 8:00 pm Eastern on MS basics, managing MS and living well. Registration is required and space is limited.",
+      "why": "A chance to ask a health professional questions after a new diagnosis.",
+      "source": "National MS Society",
+      "url": "https://engage.nationalmssociety.org/new_to_ms_january_2027_virtual/home"
+    },
+    {
+      "id": "2027-01-01-cando-cannabis-qa-jan-26",
+      "added": "2027-01-01",
+      "order": 3,
+      "tag": "Events",
+      "when": "01/26/2027",
+      "title": "Online Q&A on cannabis and MS, Jan. 26",
+      "summary": "Can Do MS hosts a free virtual session on cannabis and MS symptoms, with time for questions about possible benefits, risks and forms. It runs 5:00 to 6:15 pm Eastern and requires registration.",
+      "source": "Can Do MS",
+      "url": "https://cando-ms.org/event/your-questions-answered-cannabis-and-ms/"
     }
   ]
 }

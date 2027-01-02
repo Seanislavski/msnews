@@ -1,30 +1,7 @@
 {
-  "lastUpdated": "2027-01-01",
-  "lastChecked": "2027-01-01",
+  "lastUpdated": "2027-01-02",
+  "lastChecked": "2027-01-02",
   "stories": [
-    {
-      "id": "2026-12-03-foralumab-safety-report",
-      "added": "2026-12-03",
-      "order": 3,
-      "tag": "Treatment",
-      "when": "12/02/2026",
-      "title": "Company news: no serious side effects tied to nasal spray foralumab so far",
-      "summary": "The maker reports no serious side effects attributed to foralumab, an experimental nasal spray, in a safety report covering people with nonactive secondary progressive MS and other conditions. Benefit claims come from 14 people with no comparison group, so they are early.",
-      "source": "Multiple Sclerosis News Today",
-      "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/02/long-term-data-back-safety-experimental-nasal-spray-ms/"
-    },
-    {
-      "id": "2026-12-04-uppsala-rituximab-progression",
-      "added": "2026-12-04",
-      "order": 1,
-      "tag": "Research",
-      "when": "12/03/2026",
-      "title": "Swedish registry: MS can worsen over 10 years even without relapses",
-      "summary": "In more than 3,000 people with relapsing MS on rituximab, about 9 in 10 had no relapses at 10 years, but disability worsened in an estimated 34%. Most worsening happened without relapses or new MRI changes.",
-      "why": "Rituximab is used off-label for MS in Sweden. The figures are model estimates from one country's registry.",
-      "source": "Medical Xpress (Uppsala University)",
-      "url": "https://medicalxpress.com/news/2026-12-ms-effective-treatment.html"
-    },
     {
       "id": "2026-12-04-gut-bacteria-reanalysis",
       "added": "2026-12-04",
@@ -693,6 +670,28 @@
       "summary": "Can Do MS hosts a free virtual session on cannabis and MS symptoms, with time for questions about possible benefits, risks and forms. It runs 5:00 to 6:15 pm Eastern and requires registration.",
       "source": "Can Do MS",
       "url": "https://cando-ms.org/event/your-questions-answered-cannabis-and-ms/"
+    },
+    {
+      "id": "2027-01-02-cando-progressive-ms-jan-13",
+      "added": "2027-01-02",
+      "order": 1,
+      "tag": "Events",
+      "when": "01/13/2027",
+      "title": "Online talk on living with progressive MS, Jan. 13",
+      "summary": "Can Do MS hosts a one-hour virtual webinar at 7:00 pm Eastern with a person living with MS, a neurology provider and a mental health professional. Registration is required; cost is not listed, though Can Do MS says its programs are free.",
+      "source": "Can Do MS",
+      "url": "https://cando-ms.org/event/living-with-progressive-ms/"
+    },
+    {
+      "id": "2027-01-02-neurologylive-2026-ms-interviews",
+      "added": "2027-01-02",
+      "order": 2,
+      "tag": "Research",
+      "when": "12/21/2026",
+      "title": "Year in review: top expert interviews on MS care in 2026",
+      "summary": "NeurologyLive rounds up its 2026 interviews with MS experts on earlier detection of disease activity, stopping drugs in older patients, myelin repair research and the fenebrutinib phase 3 trials. It is a summary of interviews, not new research.",
+      "source": "NeurologyLive",
+      "url": "https://www.neurologylive.com/view/2026-year-review-top-interviews-multiple-sclerosis-care"
     }
   ]
 }
